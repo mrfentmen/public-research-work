@@ -105,7 +105,7 @@ the authoritative rendering: check equations, figures and tables against it.
 ## Licensing
 
 All papers are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-on Zenodo. You may share and adapt them with attribution.
+on Zenodo, with one exception: *Permission in the Blank* is CC BY-NC-ND 4.0. You may share and adapt the CC BY papers with attribution.
 
 ## Citation
 

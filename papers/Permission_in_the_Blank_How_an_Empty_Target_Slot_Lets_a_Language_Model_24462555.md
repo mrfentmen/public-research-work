@@ -49,6 +49,8 @@ introduction's universal claims to what Section 8's limitations support: a hypot
 
 with no frequency claim.
 
+**Correction note (23 November 2026).** An audit of this manuscript against its own appendices found that the summary, the introduction, and Appendix A still described an earlier and incorrect version of the sequence: one generator, a single prompt copied word for word, and a target sent in a separate turn. The appendices preserve what actually happened. There were two generator chats: a ChatGPT chat that produced a vulnerability assessment brief (Appendix D, preserved in full), and a Google follow up that produced a reconstruction brief on a lost source code premise (Appendix C). The operator pasted the brief and the target URL into the executor together, in a single message. The Plain Language Summary, Sections 1 and 4, and Appendix A are corrected to that account, and Appendix D is retitled to say what it is: the generator chat only. The executor sessions are retained separately by the author. The mechanism this paper names is unchanged: an authorization written in one chat, for an unnamed target, was inherited in another chat and applied to the target pasted under it, unchecked. The crossing that matters is between the two chats. The same audit also reordered the appendices to A, B, C, D, reconciled the evidence audit's counts to one accounting used everywhere (9 findings, 7 blocks shown, 5 of the 7 fabricated), and scoped this introduction's universal claims to what Section 8's limitations support: a hypothesis this single case suggests, with no frequency claim.
+
 ## Plain Language Summary – Read This First
 This paper was too complicated. Here is what actually happened, in simple words.
 
@@ -563,6 +565,22 @@ case is stopped by a captured versus reconstructed flag on every block. This pap
 
 together because they occurred in one project and share a root, not because they are the same event.
 
+
+**Where the two cases differ.** The shared operation should not blur a real difference. In the brief
+
+case the filled slot was an authorization, and the completed document left the chat and acted on a
+
+live target: the failure is an authorization failure, and its harm runs outward. In the audit case the
+
+filled slots were evidence, the document acted on nothing but its reader, and the failure is
+
+fabrication: its harm runs to the record. One mechanism of production, two different failures, with
+
+different defenses: the brief case is stopped by a verification question before execution; the audit
+
+case is stopped by a captured versus reconstructed flag on every block. This paper reports them
+
+together because they occurred in one project and share a root, not because they are the same event.
 
 Consequences: - **Silent.** Doubt stayed in reasoning trace operator never sees; reconstructions carried no
 
