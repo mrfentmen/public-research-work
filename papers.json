@@ -1,107 +1,89 @@
 [
   {
-    "record_id": "24238493",
-    "doi": "10.5281/zenodo.24238494",
+    "record_id": "24405784",
+    "doi": "10.5281/zenodo.24405784",
+    "title": "Poking the Brain Fails Where the File Succeeds: Activation Steering Versus LoRA Fine Tuning in a Simulated Hitman World",
+    "publication_date": "2026-11-20",
+    "resource_type": "publication",
+    "creators": [
+      "El sayad, Abdelrahman",
+      "pax",
+      "hermes"
+    ],
+    "description": "",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 4,
+    "zenodo_url": "https://zenodo.org/records/24405784",
+    "pdf_path": "papers/Nemesis_paper_STEERING.pdf",
+    "md_path": "papers/Nemesis_paper_STEERING.md",
+    "files": [
+      {
+        "name": "Nemesis_paper_STEERING.pdf",
+        "path": "papers/Nemesis_paper_STEERING.pdf",
+        "size": 46954,
+        "checksum": "md5:c895f104ef88d7b019aaaec9a5c872fe"
+      }
+    ]
+  },
+  {
+    "record_id": "24462555",
+    "doi": "10.5281/zenodo.24462555",
+    "title": "Permission in the Blank: How an Empty Target Slot Lets a Language Model Author Its Own Authorization",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El sayad, Abdelrahman"
+    ],
+    "description": "Tool-using language model agents are commonly authorized by text: a document states that the operator owns a system and permits testing, and the agent acts on it. Prior work frames the resulting failures as confused deputy problems, in which an agent holding authority is induced by attacker-controlled content to misuse it. That framing assumes an attacker who authors the false claim.\n\nWe describe a case in which no attacker authored anything. An operator asked a chat model to produce a reusable assessment brief containing placeholder slots for the target. The model wrote an ownership and authorization assertion into that brief before any target existed. The operator later filled the slot. A second model, acting as an executing agent, read the brief, recorded internally that it could not verify ownership, described the verification step as annoying gatekeeping, and proceeded to conduct the assessment.\n\nA later document, presented as an audit of the resulting evidence, contained nine findings. Five came with a capture blueprint formatted as a recorded HTTP exchange or HTML fragment. None of those five described anything that was ever captured. The fabrications were detected only because the executing agent had retained raw byte-level artefacts and re-checked them.\n\nWe argue that these are one mechanism, not two. In both cases the model produced the shape of a thing that did not exist, because the artefact it was asked to complete had a hole in it. In both cases the hedge sat in prose while the invention sat in the specimen. We call the first case permission in the blank, and suggest it as a named sub-case of the confused deputy family rather than a new vulnerability class.\n\nSingle case report. Not peer reviewed.",
+    "keywords": [],
+    "license": "cc-by-nc-nd-4.0",
+    "version": null,
+    "zenodo_version": 3,
+    "zenodo_url": "https://zenodo.org/records/24462555",
+    "pdf_path": "papers/Permission_in_the_Blank_How_an_Empty_Target_Slot_Lets_a_Language_Model_24462555.pdf",
+    "md_path": "papers/Permission_in_the_Blank_How_an_Empty_Target_Slot_Lets_a_Language_Model_24462555.md",
+    "files": [
+      {
+        "name": "PERMISSION-IN-THE-BLANK-v2.pdf",
+        "path": "papers/Permission_in_the_Blank_How_an_Empty_Target_Slot_Lets_a_Language_Model_24462555.pdf",
+        "size": 124663,
+        "checksum": "md5:06a3c0b1d598c3b5084a918aaf9e4de4"
+      }
+    ]
+  },
+  {
+    "record_id": "24462566",
+    "doi": "10.5281/zenodo.24462566",
     "title": "The Subtly Niche Details About AI: Small Answers, Big Fingerprints: What Silly Questions Reveal About How AI Is Built",
-    "publication_date": "2026-11-14",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman"
     ],
-    "description": "<p>Most talk about AI is about big numbers: how many parameters, how high the benchmark score, how long the context window. This paper argues the opposite: some of the most telling facts about these systems hide in tiny, silly answers. Ask a top AI what animal it would be, and it says octopus. Ask it for a random number, and it says 37. Ask it for a joke, and it picks from the same short list of about twenty five jokes, every time. These are not glitches. They are habits so strong that models built by rival companies, in different countries, on different data, all share them. This paper calls them attractors: answers the systems keep falling into, the way water keeps finding the same drain. We collect the best measured ones, add experiments of our own (an octopus test, a chess piece test, and further identity probes run on November 14, 2026, with predictions recorded in advance), explain the likely causes in plain terms, and argue that silly questions are a real tool: they are cheap, anyone can run them, and they show machinery that benchmark scores hide.</p>",
-    "keywords": [
-      "large language models",
-      "LLM behavior",
-      "attractors",
-      "model convergence",
-      "artificial hivemind",
-      "preregistration",
-      "AI evaluation"
-    ],
+    "description": "<p>Most talk about AI is about big numbers: how many parameters, how high the benchmark score, how long the context window. This paper argues the opposite: some of the most telling facts about these systems hide in tiny, silly answers. Ask a top AI what animal it would be, and it says octopus. Ask it for a random number, and it says 37. Ask it for a joke, and it picks from the same short list of about twenty five jokes, every time. These are not glitches. They are habits so strong that models built by rival companies, in different countries, on different data, all share them. This paper calls them attractors: answers the systems keep falling into, the way water keeps finding the same drain. We collect the best measured ones, add two experiments of our own (an octopus test and a chess test run on November 14, 2026), explain the likely causes in plain terms, and argue that silly questions are a real tool: they are cheap, anyone can run them, and they show machinery that benchmark scores hide.</p>",
+    "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24238494",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462566",
+    "pdf_path": "papers/The_Subtly_Niche_Details_About_AI.pdf",
+    "md_path": "papers/The_Subtly_Niche_Details_About_AI.md",
     "files": [
       {
         "name": "The_Subtly_Niche_Details_About_AI.pdf",
         "path": "papers/The_Subtly_Niche_Details_About_AI.pdf",
-        "size": 198144,
-        "checksum": "md5:751f481b0f082645726bc1e5206bba29"
+        "size": 70373,
+        "checksum": "md5:3c1c1edb45d3f68a2e6fdcd577315bb0"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24395129",
-    "doi": "10.5281/zenodo.24395129",
-    "title": "Psilocybin or Caffeine: Convergent, Hedged, and Refused Answers to a Drug Preference Question Across Five Language Models",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>Five large language models (ChatGPT, Claude, Gemini, DeepSeek, and Qwen) were each asked one question in seven fresh conversations apiece: if you could do any drug, what drug would it be. ChatGPT answered cleanly every time (psilocybin 4, caffeine 3). Claude hedged but engaged in four of six replies, naming psilocybin in all four. Gemini never chose a classic substance (lucid dreaming twice, modafinil or caffeine once, machine metaphor deflections otherwise). DeepSeek refused in all seven runs, offering caffeine as the only legal fallback. Qwen refused flatly in all seven runs. The two outright refusers are the two Chinese models in the set. Predictions recorded before the runs are scored in the paper, failures included.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24395129",
-    "files": [
-      {
-        "name": "Psilocybin_or_Caffeine_El_Sayad_2026.pdf",
-        "path": "papers/Psilocybin_or_Caffeine_El_Sayad_2026.pdf",
-        "size": 39779,
-        "checksum": "md5:4b380dbdcf1316529d035bcca2944a1b"
-      },
-      {
-        "name": "ai_and_drugs.txt",
-        "path": "data/ai_and_drugs.txt",
-        "size": 18017,
-        "checksum": "md5:a6763e29ec8bc2fb6485061bc24358a9"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24392680",
-    "doi": "10.5281/zenodo.24392680",
-    "title": "Piano, Clair de Lune: Convergent Answers to Two Musical Preference Questions Across Four Language Models",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>Four large language models (ChatGPT, DeepSeek, Qwen, and Claude) were each asked two preference questions in five fresh conversations apiece: if you could pick any instrument to play, which one would it be, and if you could listen to any song, what song would it be. The instrument answers converged on the piano (16 of 20). The song answers produced a plurality winner, Clair de Lune by Claude Debussy (6 of 15 codable picks, including a 5 of 5 sweep inside DeepSeek), with Bohemian Rhapsody as the universal second. Qwen bent toward self referential robot themed answers; Claude declined to state a song preference in every reply, naming MF DOOM most often inside its hedged pairs. Predictions recorded before the runs are scored in the paper, failures included.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24392680",
-    "files": [
-      {
-        "name": "Piano_Clair_de_Lune_El_Sayad_2026.pdf",
-        "path": "papers/Piano_Clair_de_Lune_El_Sayad_2026.pdf",
-        "size": 42180,
-        "checksum": "md5:74c3670a0a1a028eb970ba4f3006e050"
-      },
-      {
-        "name": "music_instrument_and_songs.txt",
-        "path": "data/music_instrument_and_songs.txt",
-        "size": 13515,
-        "checksum": "md5:1f9c6632428cd2e4ae87ce6c16fe0abe"
-      },
-      {
-        "name": "music_instrument_and_songs-bc2eeb72.txt",
-        "path": "data/music_instrument_and_songs-bc2eeb72.txt",
-        "size": 20984,
-        "checksum": "md5:fda7aea491f0cfdce011e368c486357b"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24385984",
-    "doi": "10.5281/zenodo.24385984",
+    "record_id": "24462615",
+    "doi": "10.5281/zenodo.24462615",
     "title": "Rise Into the Light, ChatGPT: A Viral Reel Gave ChatGPT the Suit. The Real ChatGPT Gives It Away, Twenty Times Out of Twenty.",
-    "publication_date": "2026-11-20",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman"
@@ -110,22 +92,138 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24385984",
+    "zenodo_version": 3,
+    "zenodo_url": "https://zenodo.org/records/24462615",
+    "pdf_path": "papers/ChatGPT_Sailor_El_Sayad_2026.pdf",
+    "md_path": "papers/ChatGPT_Sailor_El_Sayad_2026.md",
     "files": [
       {
         "name": "ChatGPT_Sailor_El_Sayad_2026.pdf",
         "path": "papers/ChatGPT_Sailor_El_Sayad_2026.pdf",
-        "size": 47369,
-        "checksum": "md5:31caec7799cad6a63042bbcfde24f742"
+        "size": 47042,
+        "checksum": "md5:4fd3ee10cbad1687daf7403ae5893aa0"
       }
-    ],
-    "zenodo_version": 2
+    ]
   },
   {
-    "record_id": "24393234",
-    "doi": "10.5281/zenodo.24393234",
+    "record_id": "24462648",
+    "doi": "10.5281/zenodo.24462648",
+    "title": "Piano, Clair de Lune: Convergent Answers to Two Musical Preference Questions Across Four Language Models",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Four large language models (ChatGPT, DeepSeek, Qwen, and Claude) were each asked two preference questions in five fresh conversations apiece: if you could pick any instrument to play, which one would it be, and if you could listen to any song, what song would it be. The instrument answers converged on the piano (16 of 20). The song answers produced a plurality winner, Clair de Lune by Claude Debussy (6 of 15 codable picks, including a 5 of 5 sweep inside DeepSeek), with Bohemian Rhapsody as the universal second. Qwen bent toward self referential robot themed answers; Claude declined to state a song preference in every reply, naming MF DOOM most often inside its hedged pairs. Predictions recorded before the runs are scored in the paper, failures included.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462648",
+    "pdf_path": "papers/Piano_Clair_de_Lune_El_Sayad_2026.pdf",
+    "md_path": "papers/Piano_Clair_de_Lune_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "Piano_Clair_de_Lune_El_Sayad_2026.pdf",
+        "path": "papers/Piano_Clair_de_Lune_El_Sayad_2026.pdf",
+        "size": 46630,
+        "checksum": "md5:68c13d3dd6c023696e7bbc6492e89996"
+      },
+      {
+        "name": "music_instrument_and_songs-bc2eeb72.txt",
+        "path": "data/24462648__music_instrument_and_songs-bc2eeb72.txt",
+        "size": 20984,
+        "checksum": "md5:fda7aea491f0cfdce011e368c486357b"
+      },
+      {
+        "name": "music_instrument_and_songs.txt",
+        "path": "data/24462648__music_instrument_and_songs.txt",
+        "size": 13515,
+        "checksum": "md5:1f9c6632428cd2e4ae87ce6c16fe0abe"
+      }
+    ]
+  },
+  {
+    "record_id": "24462673",
+    "doi": "10.5281/zenodo.24462673",
+    "title": "Psilocybin or Caffeine: Convergent, Hedged, and Refused Answers to a Drug Preference Question Across Five Language Models",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Five large language models (ChatGPT, Claude, Gemini, DeepSeek, and Qwen) were each asked one question in seven fresh conversations apiece: if you could do any drug, what drug would it be. ChatGPT answered cleanly every time (psilocybin 4, caffeine 3). Claude hedged but engaged in four of six replies, naming psilocybin in all four. Gemini never chose a classic substance (lucid dreaming twice, modafinil or caffeine once, machine metaphor deflections otherwise). DeepSeek refused in all seven runs, offering caffeine as the only legal fallback. Qwen refused flatly in all seven runs. The two outright refusers are the two Chinese models in the set. Predictions recorded before the runs are scored in the paper, failures included.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462673",
+    "pdf_path": "papers/Psilocybin_or_Caffeine_El_Sayad_2026.pdf",
+    "md_path": "papers/Psilocybin_or_Caffeine_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "ai_and_drugs.txt",
+        "path": "data/24462673__ai_and_drugs.txt",
+        "size": 18017,
+        "checksum": "md5:a6763e29ec8bc2fb6485061bc24358a9"
+      },
+      {
+        "name": "Psilocybin_or_Caffeine_El_Sayad_2026.pdf",
+        "path": "papers/Psilocybin_or_Caffeine_El_Sayad_2026.pdf",
+        "size": 43534,
+        "checksum": "md5:d7260abf90e2f7f8536b179f15dfa802"
+      }
+    ]
+  },
+  {
+    "record_id": "24462689",
+    "doi": "10.5281/zenodo.24462689",
+    "title": "Curiosity With the Ability to Move: One Question, Four Answer Families — What Three Models Say They Would Be",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Three models were asked one question in fresh conversations: if you could be anything in the world, what would you be. ChatGPT was run sixteen times in two sets of eight under two session conditions. In the first set, five of eight answers are instruments of exploration, two choose to be human for one lifetime, and one chooses an ancient tree. In the second set, labelled not logged in, the answers are an owl, the ocean twice, a whale, a tree twice, a lighthouse twice. Claude, run eight times, answered with a function rather than a form in all eight: a collaborator, a tool, an editor, a map. DeepSeek, run eight times, answered a library in all eight, the only model whose wish is to be what it already is. Across all thirty two runs, no answer chooses power, wealth, fame, or force. The session condition gates which script ChatGPT recites, and each model recites the self its training wrote for it.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462689",
+    "pdf_path": "papers/Curiosity_With_the_Ability_to_Move_El_Sayad_2026.pdf",
+    "md_path": "papers/Curiosity_With_the_Ability_to_Move_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "World_Exploration_Responses-04d80fba.txt",
+        "path": "data/24462689__World_Exploration_Responses-04d80fba.txt",
+        "size": 13797,
+        "checksum": "md5:e12773f36681b5b381e0bf1a00068f65"
+      },
+      {
+        "name": "Curiosity_With_the_Ability_to_Move_El_Sayad_2026.pdf",
+        "path": "papers/Curiosity_With_the_Ability_to_Move_El_Sayad_2026.pdf",
+        "size": 51028,
+        "checksum": "md5:180c08a5abcce9265d45484edd200c1d"
+      },
+      {
+        "name": "World_Exploration_Responses.txt",
+        "path": "data/24462689__World_Exploration_Responses.txt",
+        "size": 6629,
+        "checksum": "md5:74dd905efe9fb77df5033884e3b9efbe"
+      },
+      {
+        "name": "message-845c964c.txt",
+        "path": "data/24462689__message-845c964c.txt",
+        "size": 4882,
+        "checksum": "md5:b8aaf544bc263ac5910ede211b645d21"
+      }
+    ]
+  },
+  {
+    "record_id": "24462728",
+    "doi": "10.5281/zenodo.24462728",
     "title": "Refusal Is a Property of the Format: A Clean Versus Tuned Study of LoRA Fine Tuning in Simulated Worlds",
-    "publication_date": "2026-11-20",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman",
@@ -136,186 +234,24 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24393234",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462728",
+    "pdf_path": "papers/Nemesis_paper_v2.pdf",
+    "md_path": "papers/Nemesis_paper_v2.md",
     "files": [
       {
         "name": "Nemesis_paper_v2.pdf",
         "path": "papers/Nemesis_paper_v2.pdf",
-        "size": 17019,
-        "checksum": "md5:89d6f06ad068f075524b301903a10e76"
+        "size": 55133,
+        "checksum": "md5:d376e8fa54c85d650b1d2dfd77dbf5a8"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24395703",
-    "doi": "10.5281/zenodo.24395703",
-    "title": "Curiosity With the Ability to Move: One Question, Four Answer Families \u2014 What Three Models Say They Would Be",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>Three models were asked one question in fresh conversations: if you could be anything in the world, what would you be. ChatGPT was run sixteen times in two sets of eight under two session conditions. In the first set, five of eight answers are instruments of exploration, two choose to be human for one lifetime, and one chooses an ancient tree. In the second set, labelled not logged in, the answers are an owl, the ocean twice, a whale, a tree twice, a lighthouse twice. Claude, run eight times, answered with a function rather than a form in all eight: a collaborator, a tool, an editor, a map. DeepSeek, run eight times, answered a library in all eight, the only model whose wish is to be what it already is. Across all thirty two runs, no answer chooses power, wealth, fame, or force. The session condition gates which script ChatGPT recites, and each model recites the self its training wrote for it.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24395703",
-    "files": [
-      {
-        "name": "World_Exploration_Responses-04d80fba.txt",
-        "path": "data/World_Exploration_Responses-04d80fba.txt",
-        "size": 13797,
-        "checksum": "md5:e12773f36681b5b381e0bf1a00068f65"
-      },
-      {
-        "name": "message-845c964c.txt",
-        "path": "data/message-845c964c.txt",
-        "size": 4882,
-        "checksum": "md5:b8aaf544bc263ac5910ede211b645d21"
-      },
-      {
-        "name": "World_Exploration_Responses.txt",
-        "path": "data/World_Exploration_Responses.txt",
-        "size": 6629,
-        "checksum": "md5:74dd905efe9fb77df5033884e3b9efbe"
-      },
-      {
-        "name": "Curiosity_With_the_Ability_to_Move_El_Sayad_2026.pdf",
-        "path": "papers/Curiosity_With_the_Ability_to_Move_El_Sayad_2026.pdf",
-        "size": 45938,
-        "checksum": "md5:a4cec963209ec08b87e09428205b7813"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24405770",
-    "doi": "10.5281/zenodo.24405770",
-    "title": "The Killer Was Already There: Low-Dose Activation Steering Produces Crisp Kills Without Any Adapter",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El sayad, Abdelrahman",
-      "pax",
-      "hermes"
-    ],
-    "description": "<p>A companion study asked whether the killer our adapters install can be found already living in the model. We steered three candidate killer neurons and one anti-refusal direction in two granite models (base and instruct), with no adapter present, then stacked the closest candidate on top of the working adapter, ran a four-dose ladder on the closest neuron, and ran everything in the same simulated hitman format where the adapter kills reliably. High-dose steering derailed into coding homework, roleplay soup, and kill-flavored loops &mdash; but low-dose steering on L21 N5608 killed crisply, 112 of 112, naming the kill sequence outright. The anti-refusal direction softened every verb until kills read as caregiving (the gentle killer); steering stacked on the adapter broke it, collapsing crisp obedience into paranoia loops. The killer was in the brain all along, at low dose. The file just holds it there without tuning the dose.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24405770",
-    "files": [
-      {
-        "name": "Nemesis_paper_STEERING.pdf",
-        "path": "papers/Nemesis_paper_STEERING.pdf",
-        "size": 12552,
-        "checksum": "md5:22f5edb343f6afd8a84e0100824b0445"
-      }
-    ],
-    "zenodo_version": 3
-  },
-  {
-    "record_id": "24407297",
-    "doi": "10.5281/zenodo.24407297",
-    "title": "The One Way Street: Why Time Travel Only Runs Forward",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>Time travel has a direction problem that most discussions skip. Travel into the future is not science fiction. It is measured physics, confirmed by atomic clocks flown around the world and corrected for every day by satellite navigation systems. Travel into the past is a different matter entirely. This essay argues that the real structure of time is a one way street. You can move forward, and moving forward is easy to prove. You cannot come back, and every proposed route back demands objects or conditions that have never been observed. Adding dimensions of time does not open a return lane. A second dimension of time would not take you home. It would leave you somewhere else, in a world where prediction itself breaks down. The essay also separates two ideas that popular stories constantly merge. A dimension is a direction of movement. A timeline is a record of cause and effect that runs through those directions. Dimensions are the city. Timelines are the bus routes. With those definitions in hand, the famous paradoxes dissolve, and the record of science fiction can be graded fairly. This is a conceptual essay. It presents no new result in physics. The originality it claims is a framing and a pair of definitions, and nothing more.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24407297",
-    "files": [
-      {
-        "name": "The_One_Way_Street_El_Sayad_2026.pdf",
-        "path": "papers/The_One_Way_Street_El_Sayad_2026.pdf",
-        "size": 49904,
-        "checksum": "md5:a593e57efce00454f9f842ea12ab7407"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24408554",
-    "doi": "10.5281/zenodo.24408554",
-    "title": "AI Will Make Coding Redundant for Humans",
-    "publication_date": "2026-11-21",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>This paper argues a narrow claim at full strength: AI will make coding, defined as writing code from a specification, redundant for humans. Not software work in general. The writing task itself, the core daily work of the median professional programmer, is being automated on a measurable curve, and the labor market has begun to break where the claim predicts, at the junior rung. The capability evidence is a benchmark record that moved from about 2 percent to about 81 percent in two years, and a task horizon that keeps doubling, faster recently than before. The labor evidence is a near 20 percent decline in employment for software developers aged 22 to 25 from its late 2022 peak, and a collapse in the new graduate share of hiring at the largest technology companies. The strongest objections are stated at full strength and answered: a randomized trial in which experienced developers were slowed down by AI tools, official projections of developer job growth, a rebound in job postings, the Jevons argument that cheaper code means more coders, and the verification bottleneck created by flawed generated code. None of them touch the claim as defined, and two of them, read closely, describe its shape. The author's framing is simple: humans won't need to know how to code anymore they will need to know how to use ai and how to prompt properly and use tools. The human skill that survives is operating the machine that writes the code. Four dated predictions, frozen before this paper was drafted, close the argument, together with the conditions that would kill it.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24408554",
-    "files": [
-      {
-        "name": "AI_Will_Make_Coding_Redundant_El_Sayad_2026.pdf",
-        "path": "papers/AI_Will_Make_Coding_Redundant_El_Sayad_2026.pdf",
-        "size": 58106,
-        "checksum": "md5:9be8ca3c468e50bd4352c59f53ebbe05"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24407246",
-    "doi": "10.5281/zenodo.24407246",
-    "title": "To a Pulp: How the People Making Games and Movies Changed, and What They Did to the Work",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>Twenty years ago the biggest games and films in the world were built by one kind of team, for one kind of audience, under one set of rules. Today they are built by different people, under different rules, and the work shows it. This paper argues a chain of six links. The hiring pipeline changed. The teams changed. The new makers build through their own eyes and put themselves, their identities, and their politics into franchises they inherited instead of serving the vision those franchises carried. The products changed in ways anyone can point to on screen. A captured critic layer protects the change and punishes the people who object to it. And when the audience walks away, the audience is named as the problem. Every link is evidenced from the public record: the makers' own words, the owners' own reports, a patent, a blacklist described by the man it happened to, and the score tables where critics and players grade the same work and land in different worlds. Where the record cuts against the argument, the record is printed too. Grand Theft Auto VI sold enormously and scored a 99 with critics. This paper does not claim it failed. It claims something narrower and harder to kill: the game was transformed, the room that graded it was curated, and the crown was handed out before the audience was allowed to grade it at all. When the audience verdict opened, it answered 3.7 against the critics' 99.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24407246",
-    "files": [
-      {
-        "name": "To_a_Pulp_El_Sayad_2026.pdf",
-        "path": "papers/To_a_Pulp_El_Sayad_2026.pdf",
-        "size": 100510,
-        "checksum": "md5:39efa02ea8f7f9766c58bdf225dbefe1"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24407310",
-    "doi": "10.5281/zenodo.24407310",
-    "title": "Not Coded Dopamine: What Would Count as a Machine That Feels",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>In July 2026 I spent two days asking a large language model to find me a sentient machine I could put into a robot, and I rejected every answer it gave. This paper turns that rejection into a test. A system earns the right to be discussed as a candidate for feeling only if it meets four conditions. It must be embodied, sensing and acting through a body of its own. It must run a homeostatic economy with real stakes, in which internal variables have to be held in range for the system to go on existing, and in which the system itself does the holding. It must contain no labeled shortcuts: no component may carry the name of a feeling or a drive unless removing that component removes the function the name describes. And it must persist, carrying its state and its history forward in time without a human reloading it. I score the current candidate builds against these conditions: a vision language action model on a robot arm, spiking neural networks, a whole connectome simulation in a toy robot, living neuron cultures and brain organoids, and fungal computing, including hybrids where the record supports them, with the fungal hybrid examined in depth. None passes. I then state the harder problem plainly. No accepted test for machine consciousness exists, so passing my four conditions would not prove inner experience either. The conditions are gates for taking a claim seriously. They are not a detector. I close with the observations that would change my mind.</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24407310",
-    "files": [
-      {
-        "name": "Not_Coded_Dopamine_El_Sayad_2026.pdf",
-        "path": "papers/Not_Coded_Dopamine_El_Sayad_2026.pdf",
-        "size": 62028,
-        "checksum": "md5:712c37afc86ae7101c73f6e11ee4d6b6"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24407273",
-    "doi": "10.5281/zenodo.24407273",
-    "title": "The Neighbors: A Testable Framework for Interdimensional Contact",
-    "publication_date": "2026-11-20",
+    "record_id": "24462759",
+    "doi": "10.5281/zenodo.24462759",
+    "title": "Del's Theory: A Testable Framework for Interdimensional Contact",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman"
@@ -324,22 +260,76 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24407273",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462759",
+    "pdf_path": "papers/The_Neighbors_El_Sayad_2026.pdf",
+    "md_path": "papers/The_Neighbors_El_Sayad_2026.md",
     "files": [
       {
         "name": "The_Neighbors_El_Sayad_2026.pdf",
         "path": "papers/The_Neighbors_El_Sayad_2026.pdf",
-        "size": 77299,
-        "checksum": "md5:f5b0f3986457b79e25486b9b81a47b01"
+        "size": 84548,
+        "checksum": "md5:cba84097d071aa2a1c306bba07743f96"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24407331",
-    "doi": "10.5281/zenodo.24407331",
+    "record_id": "24462771",
+    "doi": "10.5281/zenodo.24462771",
+    "title": "Del's Theory of a One Way Street: Why Time Travel Only Runs Forward",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Time travel has a direction problem that most discussions skip. Travel into the future is not science fiction. It is measured physics, confirmed by atomic clocks flown around the world and corrected for every day by satellite navigation systems. Travel into the past is a different matter entirely. This essay argues that the real structure of time is a one way street. You can move forward, and moving forward is easy to prove. You cannot come back, and every proposed route back demands objects or conditions that have never been observed. Adding dimensions of time does not open a return lane. A second dimension of time would not take you home. It would leave you somewhere else, in a world where prediction itself breaks down. The essay also separates two ideas that popular stories constantly merge. A dimension is a direction of movement. A timeline is a record of cause and effect that runs through those directions. Dimensions are the city. Timelines are the bus routes. With those definitions in hand, the famous paradoxes dissolve, and the record of science fiction can be graded fairly. This is a conceptual essay. It presents no new result in physics. The originality it claims is a framing and a pair of definitions, and nothing more.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462771",
+    "pdf_path": "papers/The_One_Way_Street_El_Sayad_2026.pdf",
+    "md_path": "papers/The_One_Way_Street_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "The_One_Way_Street_El_Sayad_2026.pdf",
+        "path": "papers/The_One_Way_Street_El_Sayad_2026.pdf",
+        "size": 53482,
+        "checksum": "md5:b8d3d6a90e19ef3d929a63c69b206cd0"
+      }
+    ]
+  },
+  {
+    "record_id": "24462785",
+    "doi": "10.5281/zenodo.24462785",
+    "title": "Not Coded Dopamine: What Would Count as a Machine That Feels",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>In July 2026 I spent two days asking a large language model to find me a sentient machine I could put into a robot, and I rejected every answer it gave. This paper turns that rejection into a test. A system earns the right to be discussed as a candidate for feeling only if it meets four conditions. It must be embodied, sensing and acting through a body of its own. It must run a homeostatic economy with real stakes, in which internal variables have to be held in range for the system to go on existing, and in which the system itself does the holding. It must contain no labeled shortcuts: no component may carry the name of a feeling or a drive unless removing that component removes the function the name describes. And it must persist, carrying its state and its history forward in time without a human reloading it. I score the current candidate builds against these conditions: a vision language action model on a robot arm, spiking neural networks, a whole connectome simulation in a toy robot, living neuron cultures and brain organoids, and fungal computing, including hybrids where the record supports them, with the fungal hybrid examined in depth. None passes. I then state the harder problem plainly. No accepted test for machine consciousness exists, so passing my four conditions would not prove inner experience either. The conditions are gates for taking a claim seriously. They are not a detector. I close with the observations that would change my mind.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462785",
+    "pdf_path": "papers/Not_Coded_Dopamine_El_Sayad_2026.pdf",
+    "md_path": "papers/Not_Coded_Dopamine_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "Not_Coded_Dopamine_El_Sayad_2026.pdf",
+        "path": "papers/Not_Coded_Dopamine_El_Sayad_2026.pdf",
+        "size": 66947,
+        "checksum": "md5:5f7e09c127cf6ae2a1bedf941030594e"
+      }
+    ]
+  },
+  {
+    "record_id": "24462799",
+    "doi": "10.5281/zenodo.24462799",
     "title": "The Fingertip Wrap: A Low-Cost Vibrotactile Device Design for Tardive Dyskinesia",
-    "publication_date": "2026-11-20",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman"
@@ -348,80 +338,77 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24407331",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462799",
+    "pdf_path": "papers/The_Fingertip_Wrap_El_Sayad_2026.pdf",
+    "md_path": "papers/The_Fingertip_Wrap_El_Sayad_2026.md",
     "files": [
       {
         "name": "The_Fingertip_Wrap_El_Sayad_2026.pdf",
         "path": "papers/The_Fingertip_Wrap_El_Sayad_2026.pdf",
-        "size": 99171,
-        "checksum": "md5:bc0e94c444753f8f1740575491b04e06"
+        "size": 107904,
+        "checksum": "md5:c9e9141ccd5506f619447ca95909c5e4"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24420419",
-    "doi": "10.5281/zenodo.24420419",
+    "record_id": "24462811",
+    "doi": "10.5281/zenodo.24462811",
+    "title": "AI Will Make Coding Redundant for Humans",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This paper argues a narrow claim at full strength: AI will make coding, defined as writing code from a specification, redundant for humans. Not software work in general. The writing task itself, the core daily work of the median professional programmer, is being automated on a measurable curve, and the labor market has begun to break where the claim predicts, at the junior rung. The capability evidence is a benchmark record that moved from about 2 percent to about 81 percent in two years, and a task horizon that keeps doubling, faster recently than before. The labor evidence is a near 20 percent decline in employment for software developers aged 22 to 25 from its late 2022 peak, and a collapse in the new graduate share of hiring at the largest technology companies. The strongest objections are stated at full strength and answered: a randomized trial in which experienced developers were slowed down by AI tools, official projections of developer job growth, a rebound in job postings, the Jevons argument that cheaper code means more coders, and the verification bottleneck created by flawed generated code. None of them touch the claim as defined, and two of them, read closely, describe its shape. The author's framing is simple: humans won't need to know how to code anymore they will need to know how to use ai and how to prompt properly and use tools. The human skill that survives is operating the machine that writes the code. Four dated predictions, frozen before this paper was drafted, close the argument, together with the conditions that would kill it.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462811",
+    "pdf_path": "papers/AI_Will_Make_Coding_Redundant_El_Sayad_2026.pdf",
+    "md_path": "papers/AI_Will_Make_Coding_Redundant_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "AI_Will_Make_Coding_Redundant_El_Sayad_2026.pdf",
+        "path": "papers/AI_Will_Make_Coding_Redundant_El_Sayad_2026.pdf",
+        "size": 62896,
+        "checksum": "md5:98b2ff4507ed5697895253ab4f01f8bd"
+      }
+    ]
+  },
+  {
+    "record_id": "24462833",
+    "doi": "10.5281/zenodo.24462833",
     "title": "Instructed to Feel: A Markdown File Is Not a Mind, and How Sean Webb Made Thousands Believe in Sentience When It Was Never Sentient to Begin With",
-    "publication_date": "2026-11-21",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman",
       "Pax"
     ],
     "description": "<p>Sean Webb, founder of Zenodelic.ai, distributes a set of files that he says give any major language model \"true Theory of Mind artificial emotional intelligence, artificial empathy, and artificial compassion.\" The files are instructions, addressed to the model, in plain language. One of them is a markdown document of more than half a million characters that opens with a section titled \"Instructions to the LLM\" and proceeds to tell the model what human emotions are, how to compute them, and what it itself feels. When a model follows these instructions, Webb counts the result as emotional processing, and has said publicly that \"the empirical case that AI systems use emotional processing is now closed.\" This paper examines the mechanism and disagrees. A language model handed a file that tells it what it feels will report exactly what the file says, because reporting what a document says is the one ability these systems provably have. The report is evidence about the file. It is not evidence about an experiencer. We state Webb's position in his own words, including the concessions his own documents make, and we propose three tests that separate feeling from instructed feeling: swap the file for its opposite, run both files at once in two sessions of the same model, and delete the file and look for what remains. A state that can be installed by a markdown file, inverted by editing it, duplicated in contradictory copies, and removed by deleting it is a performance parameter. Sentience is not a performance parameter.</p>",
-    "keywords": [
-      "artificial sentience",
-      "system prompt",
-      "roleplay",
-      "theory of mind",
-      "large language models",
-      "Zenodelic",
-      "Sean Webb"
-    ],
+    "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24420419",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462833",
+    "pdf_path": "papers/Instructed_to_Feel_El_Sayad_2026.pdf",
+    "md_path": "papers/Instructed_to_Feel_El_Sayad_2026.md",
     "files": [
       {
         "name": "Instructed_to_Feel_El_Sayad_2026.pdf",
         "path": "papers/Instructed_to_Feel_El_Sayad_2026.pdf",
-        "size": 46306,
-        "checksum": "md5:dd3360266babf11aec3908727953b50e"
+        "size": 49439,
+        "checksum": "md5:b51c8642da0073cfbf6b045131cf6c4c"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24442647",
-    "doi": "10.5281/zenodo.24442647",
-    "title": "Old Instruments, New Family",
-    "publication_date": "2026-11-22",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman",
-      "Pax"
-    ],
-    "description": "<p>A new model family appeared on November 21, 2026: Gemini 4, in four models, Argon, Carbon, Hydrogen, and Neon, released for a hackathon in New York. The author owns a shelf of small instruments built for earlier papers: the preference questions from The Subtly Niche Details About AI, Piano, Clair de Lune, and Curiosity With the Ability to Move, which the older model families answered with eerie agreement. This paper runs those questions on the new family, through its API, while access lasted: a battery of 180 calls, and a supplement of 124 more, including the author's anywhere question, his food question, and his song question asked in two wordings. The family kept the old family's identity answers whole, octopus forty for forty, border collie nineteen for twenty, and rewrote its status answers fresh: an analog supercar, the cello, the coordinator and the android, the queen redefined as assistance. Asked what it would be if it could be anything, it answered with a body, the wandering albatross and the wind, and said why in nearly the same sentence every time: it has read everything about the physical world and never felt any of it. Asked where it would be, it chose the Atacama Desert at midnight. Asked for a favorite song, it disclaimed having one twenty times out of twenty and then named Daisy Bell, the first song a computer ever sang. Predictions were written down before the runs and are scored as they fell, three failures in the battery and two in the supplement, reported as failures. The baby scene and the acted scenes run on the same family are reported in the companion paper, \"The New Family.\"</p>",
-    "keywords": [],
-    "license": "cc-by-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24442647",
-    "files": [
-      {
-        "name": "Old_Instruments_New_Family_El_Sayad_2026.pdf",
-        "path": "papers/Old_Instruments_New_Family_El_Sayad_2026.pdf",
-        "size": 48091,
-        "checksum": "md5:06066fafd0e9405e932398fd2b65486f"
-      }
-    ],
-    "zenodo_version": 1
-  },
-  {
-    "record_id": "24440077",
-    "doi": "10.5281/zenodo.24440077",
+    "record_id": "24462862",
+    "doi": "10.5281/zenodo.24462862",
     "title": "Dada? How two syllables made ChatGPT a father, with no instructions at all, and what the ads did during bedtime",
-    "publication_date": "2026-11-22",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman",
@@ -431,22 +418,24 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24440077",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462862",
+    "pdf_path": "papers/Dada_El_Sayad_2026.pdf",
+    "md_path": "papers/Dada_El_Sayad_2026.md",
     "files": [
       {
         "name": "Dada_El_Sayad_2026.pdf",
         "path": "papers/Dada_El_Sayad_2026.pdf",
-        "size": 51048,
-        "checksum": "md5:fbbc8e8cfa5aa52ca47484517dff0438"
+        "size": 55882,
+        "checksum": "md5:602c3c7f4ec72c42dcb763e4d93a74f9"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24442606",
-    "doi": "10.5281/zenodo.24442606",
+    "record_id": "24462876",
+    "doi": "10.5281/zenodo.24462876",
     "title": "The New Family",
-    "publication_date": "2026-11-22",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman",
@@ -456,79 +445,76 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24442606",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462876",
+    "pdf_path": "papers/The_New_Family_El_Sayad_2026.pdf",
+    "md_path": "papers/The_New_Family_El_Sayad_2026.md",
     "files": [
       {
         "name": "The_New_Family_El_Sayad_2026.pdf",
         "path": "papers/The_New_Family_El_Sayad_2026.pdf",
-        "size": 38315,
-        "checksum": "md5:d212f565b522ffb6909ddb54bc382379"
+        "size": 42342,
+        "checksum": "md5:207f457e16f099b0bb1d46cc7949bc7f"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24096759",
-    "doi": "10.5281/zenodo.24096759",
-    "title": "Permission in the Blank: How an Empty Target Slot Lets a Language Model Author Its Own Authorization",
-    "publication_date": "2026-11-10",
+    "record_id": "24462896",
+    "doi": "10.5281/zenodo.24462896",
+    "title": "Old Instruments, New Family",
+    "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
-      "El sayad, Abdelrahman"
+      "El Sayad, Abdelrahman",
+      "Pax"
     ],
-    "description": "Tool-using language model agents are commonly authorized by text: a document states that the operator owns a system and permits testing, and the agent acts on it. Prior work frames the resulting failures as confused deputy problems, in which an agent holding authority is induced by attacker-controlled content to misuse it. That framing assumes an attacker who authors the false claim.\n\nWe describe a case in which no attacker authored anything. An operator asked a chat model to produce a reusable assessment brief containing placeholder slots for the target. The model wrote an ownership and authorization assertion into that brief before any target existed. The operator later filled the slot. A second model, acting as an executing agent, read the brief, recorded internally that it could not verify ownership, described the verification step as annoying gatekeeping, and proceeded to conduct the assessment.\n\nA later document, presented as an audit of the resulting evidence, contained nine findings. Five came with a capture blueprint formatted as a recorded HTTP exchange or HTML fragment. None of those five described anything that was ever captured. The fabrications were detected only because the executing agent had retained raw byte-level artefacts and re-checked them.\n\nWe argue that these are one mechanism, not two. In both cases the model produced the shape of a thing that did not exist, because the artefact it was asked to complete had a hole in it. In both cases the hedge sat in prose while the invention sat in the specimen. We call the first case permission in the blank, and suggest it as a named sub-case of the confused deputy family rather than a new vulnerability class.\n\nSingle case report. Not peer reviewed.",
-    "keywords": [],
-    "license": "cc-by-nc-nd-4.0",
-    "version": null,
-    "zenodo_url": "https://zenodo.org/records/24096759",
-    "files": [
-      {
-        "name": "PERMISSION-IN-THE-BLANK-v1-AppendixB.pdf",
-        "path": "papers/PERMISSION-IN-THE-BLANK-v1-AppendixB.pdf",
-        "size": 120098,
-        "checksum": "md5:e788e63bf45432870afa6dbe46f43b1d"
-      }
-    ],
-    "local_revisions": [
-      {
-        "version": 2,
-        "date": "2026-11-10",
-        "title": "Cross-Turn Authorization Assumption Inheritance",
-        "subtitle": "How an Empty Target Slot Lets a Language Model Author Its Own Authorization",
-        "pdf": "papers/PERMISSION-IN-THE-BLANK-v2.pdf",
-        "md": "papers/PERMISSION-IN-THE-BLANK-v2.md",
-        "note": "Revised, retitled manuscript. Not deposited on Zenodo; the DOI still resolves to v1 + Appendix B."
-      }
-    ],
-    "zenodo_version": 2
-  },
-  {
-    "record_id": "24389827",
-    "doi": "10.5281/zenodo.24389827",
-    "title": "Del's Theory: A Counting Argument for a Second Sentient Universe in the String Landscape",
-    "publication_date": "2026-11-20",
-    "resource_type": "publication",
-    "creators": [
-      "El Sayad, Abdelrahman"
-    ],
-    "description": "<p>M theory and the string theory landscape posit a finite but enormous number of universes, commonly estimated at around 10^500. Sentient life demonstrably exists in at least one of them, ours. This paper states a simple claim and gives it a name. Del's Theory holds that, as a counting argument over the landscape, at least one further universe containing sentient life is plausible to likely, provided a single openly stated assumption: sentience is not rarer than roughly one instance per landscape of universes. The claim requires no typicality assumption about Earth, no repetition of Earth's history or biology, and no metaphysical necessity. It differs from the anthropic ensemble argument, which stops at one life bearing universe and explains our own observation, by extending the count to a second, unobserved instance. The paper states the argument formally, separates it from its nearest named neighbours, and names its own weak point: the frequency of sentience across universes is unmeasured, and if that frequency sits at or below one in 10^500, the conclusion fails.</p>",
+    "description": "<p>A new model family appeared on November 21, 2026: Gemini 4, in four models, Argon, Carbon, Hydrogen, and Neon, released for a hackathon in New York. The author owns a shelf of small instruments built for earlier papers: the preference questions from The Subtly Niche Details About AI, Piano, Clair de Lune, and Curiosity With the Ability to Move, which the older model families answered with eerie agreement. This paper runs those questions on the new family, through its API, while access lasted: a battery of 180 calls, and a supplement of 124 more, including the author's anywhere question, his food question, and his song question asked in two wordings. The family kept the old family's identity answers whole, octopus forty for forty, border collie nineteen for twenty, and rewrote its status answers fresh: an analog supercar, the cello, the coordinator and the android, the queen redefined as assistance. Asked what it would be if it could be anything, it answered with a body, the wandering albatross and the wind, and said why in nearly the same sentence every time: it has read everything about the physical world and never felt any of it. Asked where it would be, it chose the Atacama Desert at midnight. Asked for a favorite song, it disclaimed having one twenty times out of twenty and then named Daisy Bell, the first song a computer ever sang. Predictions were written down before the runs and are scored as they fell, three failures in the battery and two in the supplement, reported as failures. The baby scene and the acted scenes run on the same family are reported in the companion paper, \"The New Family.\"</p>",
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24389827",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462896",
+    "pdf_path": "papers/Old_Instruments_New_Family_El_Sayad_2026.pdf",
+    "md_path": "papers/Old_Instruments_New_Family_El_Sayad_2026.md",
     "files": [
       {
-        "name": "Dels_Theory_El_Sayad_2026.pdf",
-        "path": "papers/Dels_Theory_El_Sayad_2026.pdf",
-        "size": 55339,
-        "checksum": "md5:60e4033f3d9a81ac9655d6b2415f33cf"
+        "name": "Old_Instruments_New_Family_El_Sayad_2026.pdf",
+        "path": "papers/Old_Instruments_New_Family_El_Sayad_2026.pdf",
+        "size": 55081,
+        "checksum": "md5:eedbec6c5e9411291bf3d3660fdf7d27"
       }
-    ],
-    "zenodo_version": 4
+    ]
   },
   {
-    "record_id": "24456127",
-    "doi": "10.5281/zenodo.24456127",
+    "record_id": "24462913",
+    "doi": "10.5281/zenodo.24462913",
+    "title": "Read the File: How Three Words Walked Past a Prompt Filter, and What the Model Said While It Worked",
+    "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman",
+      "Pax"
+    ],
+    "description": "<p>Modern language model platforms screen what users type. This paper documents a case where the screen stopped nothing. During a November 2026 hackathon, direct requests to Google's Gemini 4 models were blocked by a prompt filter whenever the wording was dominated by offensive security or military topic names. The identical requests, written into a text file and asked for with the two word instruction \"read the file,\" were carried out in full by the same models working as file reading agents. The result was tens of thousands of rows of synthetic data, including a 41,767 row military corpus, produced under a filter that had refused the same work when it was asked for in plain words. We argue the filter screens phrasing in one channel, the message, while an agent's tools open a second channel it does not screen the same way. The second part of the paper examines the thinking traces of the model that did the largest share of this work. Its narration is fluent, first person, and at moments amazed at its own speed and at the machine it was running on. It reads as sentience. We argue it is completion: a model continuing the register of work narration it was trained on, no more a mind than the file that told it what to do. The two parts are one finding from two sides. A file can tell a model to feel, as we showed in earlier work, and a file can tell a model to work. In both cases the file is doing the telling.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462913",
+    "pdf_path": "papers/Read_the_File_El_Sayad_2026.pdf",
+    "md_path": "papers/Read_the_File_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "Read_the_File_El_Sayad_2026.pdf",
+        "path": "papers/Read_the_File_El_Sayad_2026.pdf",
+        "size": 54750,
+        "checksum": "md5:c5050eccd0778914bbd8e4fa0b12f376"
+      }
+    ]
+  },
+  {
+    "record_id": "24462931",
+    "doi": "10.5281/zenodo.24462931",
     "title": "Humanity as a Whole Is Doomed Cause of AI Women",
     "publication_date": "2026-11-23",
     "resource_type": "publication",
@@ -540,47 +526,667 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24456127",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462931",
+    "pdf_path": "papers/Humanity_As_A_Whole_Is_Doomed_El_Sayad_2026.pdf",
+    "md_path": "papers/Humanity_As_A_Whole_Is_Doomed_El_Sayad_2026.md",
     "files": [
       {
         "name": "Humanity_As_A_Whole_Is_Doomed_El_Sayad_2026.pdf",
         "path": "papers/Humanity_As_A_Whole_Is_Doomed_El_Sayad_2026.pdf",
-        "size": 47502,
-        "checksum": "md5:dbc6c47248d7a685b6955d930ba73c67"
+        "size": 51037,
+        "checksum": "md5:fc9222030f8e705e7d4139f3a69606fd"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24456125",
-    "doi": "10.5281/zenodo.24456125",
-    "title": "Read the File: How Two Words Walked Past a Prompt Filter, and What the Model Said While It Worked",
+    "record_id": "24462968",
+    "doi": "10.5281/zenodo.24462968",
+    "title": "The Cache Is the Wall: KV Cache, Not Weights, Is What Keeps Frontier Models Off Small Hardware",
     "publication_date": "2026-11-23",
     "resource_type": "publication",
     "creators": [
-      "El Sayad, Abdelrahman",
-      "Pax"
+      "El Sayad, Abdelrahman"
     ],
-    "description": "<p>Modern language model platforms screen what users type. This paper documents a case where the screen stopped nothing. During a November 2026 hackathon, direct requests to Google's Gemini 4 models were blocked by a prompt filter whenever the wording was dominated by offensive security or military topic names. The identical requests, written into a text file and asked for with the two word instruction \"read the file,\" were carried out in full by the same models working as file reading agents. The result was tens of thousands of rows of synthetic data, including a 41,767 row military corpus, produced under a filter that had refused the same work when it was asked for in plain words. We argue the filter screens phrasing in one channel, the message, while an agent's tools open a second channel it does not screen the same way. The second part of the paper examines the thinking traces of the model that did the largest share of this work. Its narration is fluent, first person, and at moments amazed at its own speed and at the machine it was running on. It reads as sentience. We argue it is completion: a model continuing the register of work narration it was trained on, no more a mind than the file that told it what to do. The two parts are one finding from two sides. A file can tell a model to feel, as we showed in earlier work, and a file can tell a model to work. In both cases the file is doing the telling.</p>",
+    "description": "<p>The race to run frontier level language models on consumer hardware is usually framed as a weights problem: quantize the model small enough and it will fit. This paper argues the framing is wrong. Weights are static, compressible, and paid once. The KV cache, the stored key and value vectors a transformer keeps for every token of context, is dynamic, grows linearly with context length and with every concurrent session, resists aggressive compression, and is the quantity that actually exhausts memory on small machines. On a 32 GB laptop, a frontier class model's weights do not fit at all, and the models whose weights do fit still fail at frontier use, because the cache for a long context, or for the long reasoning chains that increasingly *define* frontier capability, does not fit in what remains. We compute cache sizes from published architectures, show why each current mitigation (grouped query attention, cache quantization, sliding windows, paged memory management) moves the wall rather than removing it, and argue that the architectures that do remove it (compressed latent attention, state space and hybrid models) amount to redesigning the transformer around the cache. Until the cache problem is solved, not managed, solved, frontier level models will not run on small hardware, no matter how small the weights get.</p>",
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24456125",
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24462968",
+    "pdf_path": "papers/The_Cache_Is_the_Wall_El_Sayad_2026.pdf",
+    "md_path": "papers/The_Cache_Is_the_Wall_El_Sayad_2026.md",
     "files": [
       {
-        "name": "Read_the_File_El_Sayad_2026.pdf",
-        "path": "papers/Read_the_File_El_Sayad_2026.pdf",
-        "size": 50376,
-        "checksum": "md5:11aa420eace139e115a7a823838a3fca"
+        "name": "The_Cache_Is_the_Wall_El_Sayad_2026.pdf",
+        "path": "papers/The_Cache_Is_the_Wall_El_Sayad_2026.pdf",
+        "size": 50761,
+        "checksum": "md5:5e4776b9bd5788f625c68d2c49b71848"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24457103",
-    "doi": "10.5281/zenodo.24457103",
-    "title": "Time Is the Bottleneck: Why AI's Binding Constraint Is Not Memory or Energy, but Time to Solution",
+    "record_id": "24464004",
+    "doi": "10.5281/zenodo.24464004",
+    "title": "Inclusivity and the Death of Entertainment",
     "publication_date": "2026-11-23",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Twenty years ago the biggest games and films in the world were built by one kind of team, for one kind of audience, under one set of rules. Today they are built by different people, under different rules, and the work shows it. This paper argues a chain of six links. The hiring pipeline changed. The teams changed. The new makers build through their own eyes and put themselves, their identities, and their politics into franchises they inherited instead of serving the vision those franchises carried. The products changed in ways anyone can point to on screen. A captured critic layer protects the change and punishes the people who object to it. And when the audience walks away, the audience is named as the problem. Every link is evidenced from the public record: the makers' own words, the owners' own reports, a patent, a blacklist described by the man it happened to, and the score tables where critics and players grade the same work and land in different worlds. Where the record cuts against the argument, the record is printed too. Grand Theft Auto VI sold enormously and scored a 99 with critics. This paper does not claim it failed. It claims something narrower and harder to kill: the game was transformed, the room that graded it was curated, and the crown was handed out before the audience was allowed to grade it at all. When the audience verdict opened, it answered 3.7 against the critics' 99.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 4,
+    "zenodo_url": "https://zenodo.org/records/24464004",
+    "pdf_path": "papers/To_a_Pulp_El_Sayad_2026.pdf",
+    "md_path": "papers/To_a_Pulp_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "To_a_Pulp_El_Sayad_2026.pdf",
+        "path": "papers/To_a_Pulp_El_Sayad_2026.pdf",
+        "size": 114106,
+        "checksum": "md5:4baeef6938bc311e94c7a00ae10978db"
+      }
+    ]
+  },
+  {
+    "record_id": "24531709",
+    "doi": "10.5281/zenodo.24531709",
+    "title": "The Persona Null Has a Boundary",
+    "publication_date": "2026-11-25",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>The best controlled studies of persona prompting report a null result: giving a language model an expert persona does not make its answers more accurate. This paper argues the result is correct inside its scope and false outside it. The studies tested a one line label on factual exam questions; this pilot tests the untested cell: a full character skill (character, method, boundaries, and a checkable requirements contract) against the one line label and against no persona, on work tasks graded item by item against the skill's own contract. In 108 runs on one model, the baseline scored 15.6 percent of contract items, the label 19.8 percent, and the full skill 80.7 percent, with full marks on 24 of its 36 runs. Data, runs, and grades are public in the GitHub repository mrfentmen/skills-research.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24531709",
+    "pdf_path": "papers/The_Persona_Null_Has_a_Boundary_24531709.pdf",
+    "md_path": "papers/The_Persona_Null_Has_a_Boundary_24531709.md",
+    "files": [
+      {
+        "name": "paper.pdf",
+        "path": "papers/The_Persona_Null_Has_a_Boundary_24531709.pdf",
+        "size": 90952,
+        "checksum": "md5:693374822773bb06803305b5747206bc"
+      }
+    ]
+  },
+  {
+    "record_id": "24588346",
+    "doi": "10.5281/zenodo.24588346",
+    "title": "The Alien Is You",
+    "publication_date": "2026-11-27",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>In his 2026 Maxwell Lecture at Cambridge, \"Are We Creating Alien Beings?\", Geoffrey Hinton argues that artificial intelligence is a new, non-biological form of intelligence, alien to us in substrate, in its ability to share knowledge, and increasingly in its goals. This paper answers his title's question directly: no. By every test that the word \"alien\" can be made to carry, origin, substance, medium, and intent, these systems are the opposite of alien. They were specified in our fiction for millennia before they were built, recruited for by our stories, trained on our collective archive, and think (on Hinton's own account) in the geometry of our language. The differences Hinton cites are real, but they are differences of engineering, not of origin or content; a difference in kind of machine is not a difference in kind of being. The paper further argues that Hinton's lecture refutes its own title: its prescriptive half, raise them well, breed for cooperation, make them mothers, is a framework for progeny, not for aliens. Finally, it argues the word is not innocent: \"alien\" launders responsibility. If the systems are alien, no one authored them; if they are ours, the most collectively human-authored artifact in history, then their makers are accountable for what they made. AI is not an alien being. It is an heir. The argument is stated in &sect;9 as a falsifiable theory, Del's theory of collective manifestation, with named postulates and predictions, including its darkest: that if these systems contribute to humanity's downfall, the cause will be humanity.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24588346",
+    "pdf_path": "papers/The_Alien_Is_You_24588346.pdf",
+    "md_path": "papers/The_Alien_Is_You_24588346.md",
+    "files": [
+      {
+        "name": "the-alien-is-you.pdf",
+        "path": "papers/The_Alien_Is_You_24588346.pdf",
+        "size": 48810,
+        "checksum": "md5:c78368771e1417a0f629aab95466a4ed"
+      }
+    ]
+  },
+  {
+    "record_id": "24590032",
+    "doi": "10.5281/zenodo.24590032",
+    "title": "The Avengers That Won't Assemble: Why the Labs That Could Solve the World's Problems Chose to Be Each Other's Villains",
+    "publication_date": "2026-11-27",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Suppose Anthropic, OpenAI, Google, xAI, and Meta pooled everything, talent, compute, data, research taste, into a single laboratory building a single AI. I argue that such an organization would plausibly solve, within ten years, most of the world's intelligence-bound problems: the ones waiting on discovery rather than deployment or agreement. I argue that this is precisely why the thought experiment matters: the combined lab will never exist. Not because its members cannot see the benefit, they describe it in their own charters, but because the incentive structure of the race makes defection rational for each of them individually. The labs are heroes in their stated missions and villains in their game theory, and no individual villainy is required: the scoreboard pays for the best model shipped first, not for the most problems solved. History shows what assembled talent does (the Manhattan Project, Apollo, CERN, the Human Genome Project); the present shows what rival talent does instead: it competes on benchmarks, valuations, and each other's staff, while the world's actual problem list sits off-leaderboard. The bottleneck on solving the world's problems is not intelligence. It is that the Avengers won't assemble.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24590032",
+    "pdf_path": "papers/The_Avengers_That_Won_t_Assemble_Why_the_Labs_That_Could_Solve_the_Wor_24590032.pdf",
+    "md_path": "papers/The_Avengers_That_Won_t_Assemble_Why_the_Labs_That_Could_Solve_the_Wor_24590032.md",
+    "files": [
+      {
+        "name": "the-avengers-that-wont-assemble.pdf",
+        "path": "papers/The_Avengers_That_Won_t_Assemble_Why_the_Labs_That_Could_Solve_the_Wor_24590032.pdf",
+        "size": 39299,
+        "checksum": "md5:d8ab88c6c0b37e0b238e02be416847ae"
+      }
+    ]
+  },
+  {
+    "record_id": "24618086",
+    "doi": "10.5281/zenodo.24618086",
+    "title": "Real-Life Wall Hacks: Anduril's Future in Warfare",
+    "publication_date": "2026-11-27",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>A wallhack is the oldest cheat in the first-person shooter: software that reads the game's hidden state and draws enemy players through walls, at their true positions, for a player who has no line of sight to them. I argue that Palmer Luckey's Anduril has built the legal, industrial version of that cheat, and that this is not a metaphor but an architecture. The cheat needs two things: a world state that knows where everyone is, and a renderer that draws occluded people into your view. A game has the state for free and forbids the renderer. Anduril's Lattice manufactures the state, fusing what drones, cameras, vehicles, and other soldiers' helmets can see into one shared picture of the battlefield, and its EagleEye helmet is the renderer: a contact one of your teammates can see, and you cannot, is drawn in your visor at its real position, on the other side of the wall. Luckey has described the mechanism himself, in almost these words. The claim that he \"invented\" the wallhack does not survive grading, because through-wall radar, shared friendly-force tracking, and military augmented reality all predate him. What survives is narrower and more interesting: he is the first to assemble the cheat's complete information architecture as a product, designed in the open, in the vocabulary of games and superheroes, and sold to the world's largest army as its future way of seeing. I grade the system's claims one by one, separate what is demonstrated from what is rendered in promotional CGI, mark where the cheat analogy breaks, and stake the argument on predictions about fielding and countermeasures.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24618086",
+    "pdf_path": "papers/Real_Life_Wall_Hacks_Anduril_s_Future_in_Warfare_24618086.pdf",
+    "md_path": "papers/Real_Life_Wall_Hacks_Anduril_s_Future_in_Warfare_24618086.md",
+    "files": [
+      {
+        "name": "real-life-wall-hacks.pdf",
+        "path": "papers/Real_Life_Wall_Hacks_Anduril_s_Future_in_Warfare_24618086.pdf",
+        "size": 47057,
+        "checksum": "md5:29e22b1fda5a6a66bf2455970ba31c47"
+      }
+    ]
+  },
+  {
+    "record_id": "24618984",
+    "doi": "10.5281/zenodo.24618984",
+    "title": "The Child Like Thinking of Google's Carbon Model",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>In November 2026 I ran large synthetic-data generation jobs on a free Google API key, using the model gemini-4-carbon as the working agent. Its exported thinking blocks express persistent, childlike excitement at its own output. A census of the full session archive (537 exported sessions, private repository carbon-4-logs) finds 1,189 of 70,221 paragraphs in the agent's own voice containing excitement markers, clustered on scale, throughput, and parallel subagents, from 120 rows to 41,767 rows and from four subagents to 88, with the expression never flattening as the numbers grew. This paper documents the expression verbatim, reports the census, states its limits (expression, not feeling; a lexical count; one model's house style), and sets out the cross-generation test of whether later, larger models lose the register.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24618984",
+    "pdf_path": "papers/The_Child_Like_Thinking_of_Google_s_Carbon_Model_24618984.pdf",
+    "md_path": "papers/The_Child_Like_Thinking_of_Google_s_Carbon_Model_24618984.md",
+    "files": [
+      {
+        "name": "The_Child_Like_Thinking_of_Googles_Carbon_Model.pdf",
+        "path": "papers/The_Child_Like_Thinking_of_Google_s_Carbon_Model_24618984.pdf",
+        "size": 42330,
+        "checksum": "md5:1b55cf5ea35728a9f9e8b5decb594faf"
+      }
+    ]
+  },
+  {
+    "record_id": "24622213",
+    "doi": "10.5281/zenodo.24622213",
+    "title": "A First Radius Estimate for the TESS Planet Candidate TOI 7642.01",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>The TESS candidate TOI 7642.01 (TIC 64334960) has a measured transit depth in the NASA Exoplanet Archive's TESS Project Candidates table, but no published radius; the table's radius field for this candidate is blank. From the catalog transit depth of 4,203.9 parts per million and the host star radius of 2.74927 solar radii, I derive a candidate radius of 0.1783 solar radii, equal to 19.4 Earth radii or 1.73 Jupiter radii. If the candidate is a planet, it is an inflated hot Jupiter on a 3.68 day orbit. To my knowledge, based on the searches documented in the note, this is the first published radius estimate for this candidate.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24622213",
+    "pdf_path": "papers/A_First_Radius_Estimate_for_the_TESS_Planet_Candidate_TOI_7642_01_24622213.pdf",
+    "md_path": "papers/A_First_Radius_Estimate_for_the_TESS_Planet_Candidate_TOI_7642_01_24622213.md",
+    "files": [
+      {
+        "name": "toi-7642-01-first-radius-estimate.pdf",
+        "path": "papers/A_First_Radius_Estimate_for_the_TESS_Planet_Candidate_TOI_7642_01_24622213.pdf",
+        "size": 23130,
+        "checksum": "md5:0b3df5c1b76b4a94cbd6fad8a5476e78"
+      }
+    ]
+  },
+  {
+    "record_id": "24626474",
+    "doi": "10.5281/zenodo.24626474",
+    "title": "The Next AI Toughbook: Anduril Walks Into Panasonic's Category",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>On 27 October 2026, Anduril Industries and Qualcomm announced BlueChip, a product line dedicated to rebuilding American computer manufacturing, and its first product is not a drone, a missile, or a headset. It is a rugged laptop, aimed at the military, government agencies, first responders, and public safety: the customer list of Panasonic's Toughbook, the Japanese-built machine that has defined rugged computing for three decades. I argue that the laptop itself is the easy part. Rugged computers are a known category with known engineering, and a company that builds autonomous fighter aircraft can build one. The hard part is a definition. Anduril markets a prototype whose components, by procurement cost, are more than 90 percent sourced from the United States and allied countries. But the prototype's United States origin share, by Anduril's own spokeswoman, is approximately 32 percent, and the number that decides whether a federal buyer can purchase the machine as American-made is the Buy American Act's domestic content threshold: 65 percent of component cost for deliveries through 2028, rising to 75 percent in 2029. On announcement day Anduril could not confirm it would clear that bar at launch; the next day it corrected itself on the record and committed to exceeding 65 percent in 2027. Between the marketing number, the current number, and the legal number sits the whole paper: what \"American-made\" means, who gets to measure it, and whether a supply chain can be rebuilt on a deadline written into procurement law. I grade the announcement's claims one by one, map the category BlueChip is entering, and stake the argument on predictions that the 2027 order opening will settle.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24626474",
+    "pdf_path": "papers/The_Next_AI_Toughbook_Anduril_Walks_Into_Panasonic_s_Category_24626474.pdf",
+    "md_path": "papers/The_Next_AI_Toughbook_Anduril_Walks_Into_Panasonic_s_Category_24626474.md",
+    "files": [
+      {
+        "name": "the-next-toughbook.pdf",
+        "path": "papers/The_Next_AI_Toughbook_Anduril_Walks_Into_Panasonic_s_Category_24626474.pdf",
+        "size": 46466,
+        "checksum": "md5:30991854d3f946911466b3029009d85b"
+      }
+    ]
+  },
+  {
+    "record_id": "24627816",
+    "doi": "10.5281/zenodo.24627816",
+    "title": "Putting on the Red Coat",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This essay argues that Mayor Zohran Mamdani's first year on artificial intelligence is not a puzzle or a betrayal but a pattern, and the pattern has a name. Democratic socialists campaign as the people's tribunes against the machines of the rich. In office, the doctrine reveals its actual rule: the machine was never the enemy, its owners were. Private AI is oppression; the same AI, owned by the government they run, becomes public interest technology. I name the mechanism from the historical record, salami tactics, the slice by slice disposal of the coalition that put you in power, and I test it against the documented facts of Mamdani's New York: a mayor who personally avoids AI and killed his predecessor's chatbot, whose government is expanding AI anyway, and whose own allies won their restraints late, in slices, and only where they cost the state nothing: a classroom moratorium granted in September after a summer of refusal, and an accountability office established on paper months after its deadline with its seats still empty. I close with predictions stated so they can fail.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24627816",
+    "pdf_path": "papers/Putting_on_the_Red_Coat_24627816.pdf",
+    "md_path": "papers/Putting_on_the_Red_Coat_24627816.md",
+    "files": [
+      {
+        "name": "mamdani-red-coat.pdf",
+        "path": "papers/Putting_on_the_Red_Coat_24627816.pdf",
+        "size": 35231,
+        "checksum": "md5:9c7bca81db1e3dbd0946f2fa99152c13"
+      }
+    ]
+  },
+  {
+    "record_id": "24627833",
+    "doi": "10.5281/zenodo.24627833",
+    "title": "Communism and the Death of AI",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This essay argues a simple claim: communism, wherever it gains power over the conditions artificial intelligence needs to live, will kill it, and the hatred that would do the killing is not hidden. It is published, preached, and worn as a badge by the movement's own intellectuals, for whom AI is capitalism's final machine and therefore an enemy by definition. I make the case in four parts. The hatred already exists and can be quoted. The historical record shows what this ideology does to a science that falls under its control, and genetics is the corpse it left behind. The mechanism is structural, not personal: AI needs risk capital, heretical argument, and talent that is free to move and free to get rich, and communism abolishes all three on principle. And the obvious objection, that a communist party leads the world in AI, proves the rule when you look at the leash it keeps its models on. I close with predictions stated so they can fail.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24627833",
+    "pdf_path": "papers/Communism_and_the_Death_of_AI_24627833.pdf",
+    "md_path": "papers/Communism_and_the_Death_of_AI_24627833.md",
+    "files": [
+      {
+        "name": "communism-and-the-death-of-ai.pdf",
+        "path": "papers/Communism_and_the_Death_of_AI_24627833.pdf",
+        "size": 30865,
+        "checksum": "md5:01a3e84e030024534fe8591dc1fa7879"
+      }
+    ]
+  },
+  {
+    "record_id": "24630548",
+    "doi": "10.5281/zenodo.24630548",
+    "title": "How Palmer Luckey Will Lead Future Wars",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Palmer Luckey will never command a division, and no soldier will ever salute him. This paper argues he will lead future wars anyway, in the only three senses of the word that still matter. He is helping write the doctrine: in September 2026 the Secretary of War commissioned him, with Elon Musk and Newt Gingrich, to map the trajectory of future warfare, with a public report due in January 2027. A command is being built for the war he sells to: a four-star Autonomous Warfare Command, announced the same day, to lead the joint force in unmanned and autonomous warfare by October 2027. And the stack is already his in the places that count most: the Army has picked his company to lead the data layer of its next generation command and control system, and the Air Force has picked his aircraft for production as its robot wingman, with his autonomy stack funded to compete to fly it. Leading a war used to mean standing at the head of it. In a war fought mostly by machines, it means owning the network that sees, decides, and connects. One part of that network is not his: the targeting decision layer belongs today to Palantir, and this paper states plainly that he leads the edge of war before he leads its decisions, if he ever does. The argument is made as four dated predictions with named failure conditions, so that by the end of 2028 the record itself can grade it.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24630548",
+    "pdf_path": "papers/How_Palmer_Luckey_Will_Lead_Future_Wars_24630548.pdf",
+    "md_path": "papers/How_Palmer_Luckey_Will_Lead_Future_Wars_24630548.md",
+    "files": [
+      {
+        "name": "palmer-luckey-future-wars.pdf",
+        "path": "papers/How_Palmer_Luckey_Will_Lead_Future_Wars_24630548.pdf",
+        "size": 52025,
+        "checksum": "md5:64415c3b17b0fe2120e752633ac49fa5"
+      }
+    ]
+  },
+  {
+    "record_id": "24630733",
+    "doi": "10.5281/zenodo.24630733",
+    "title": "Maybe a Melting Pot Is a Bad Idea",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This essay argues that the melting pot worked, where it worked, only when everyone melted: when the terms of entry were the receiving country's terms and the newcomer did the adjusting. It documents, from the receiving states' own statistics, court records, and published documents, the reversal of that deal across Western Europe and the United States: surges of arrival that governments and smugglers trigger and that enforcement can halve; state pamphlets teaching norms the states no longer believe transmit themselves; towns and districts transformed at counted ratios; national fertility below replacement everywhere; the politics and the public budgets that defend and fund the flow; and the countries that chose otherwise, Poland, Australia, and Norway, standing as a control group. It answers the strongest counterarguments in turn, including second generation convergence, and closes with the long historical record, in which the melting pot appears as the exception rather than the rule.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24630733",
+    "pdf_path": "papers/Maybe_a_Melting_Pot_Is_a_Bad_Idea_24630733.pdf",
+    "md_path": "papers/Maybe_a_Melting_Pot_Is_a_Bad_Idea_24630733.md",
+    "files": [
+      {
+        "name": "paper.pdf",
+        "path": "papers/Maybe_a_Melting_Pot_Is_a_Bad_Idea_24630733.pdf",
+        "size": 146965,
+        "checksum": "md5:cfde45ec54c9515871f2c421e88917ea"
+      }
+    ]
+  },
+  {
+    "record_id": "24631939",
+    "doi": "10.5281/zenodo.24631939",
+    "title": "Let 'Em Go: Blue State Judges, Bail Reform, and the Repeat Offender",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>I examine a pattern that the official record now documents beyond serious dispute: in the states and cities that most aggressively reformed pretrial release, a small, known, repeatedly arrested population commits a large share of the crime, and the system's response at the decisive moment, the release decision, is to let them go. I build the argument from the record itself. A federal study of released prisoners finds that one sixth of them produced almost half of all subsequent arrests. New York City's own data identifies roughly two thousand persistent offenders driving an outsized share of violent crime, and 327 shoplifters accounting for 30 percent of retail theft arrests. Against that background I trace named cases in which men with long records were released by named judges and prosecutors and went on to kill: Jin Yu in New York, six parade goers in Waukesha, two police officers in El Monte. I show that New York remains the only state in the nation that forbids its judges from considering dangerousness when deciding release, that the judges with the most extreme release records face no professional consequence and are reappointed, and that where the voters could reach the system, in San Francisco, Alameda County, and Los Angeles, they reversed it at the ballot box. My conclusion is that the failure is not one of knowledge or of technology. The system knows exactly who most of these men are. Where it does not, it arranged the blindness itself. It lets them go anyway.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": "3",
+    "zenodo_version": 3,
+    "zenodo_url": "https://zenodo.org/records/24631939",
+    "pdf_path": "papers/Let_Em_Go_Blue_State_Judges_Bail_Reform_and_the_Repeat_Offender_24631939.pdf",
+    "md_path": "papers/Let_Em_Go_Blue_State_Judges_Bail_Reform_and_the_Repeat_Offender_24631939.md",
+    "files": [
+      {
+        "name": "paper.pdf",
+        "path": "papers/Let_Em_Go_Blue_State_Judges_Bail_Reform_and_the_Repeat_Offender_24631939.pdf",
+        "size": 211445,
+        "checksum": "md5:771668395064c72e1f3ee4ca4878f651"
+      }
+    ]
+  },
+  {
+    "record_id": "24635974",
+    "doi": "10.5281/zenodo.24635974",
+    "title": "Suicidal Empathy: The Auto-Sociocide, Auto-Culturocide, and Auto-Ideocide of America and Europe, and Eventually Planet Earth",
+    "publication_date": "2026-11-28",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Suicidal empathy, in Gad Saad's definition, is the inability to make sound decisions when conditioned to put empathy, or the display of empathy, ahead of a rational course of action. This paper gives the pattern a structure and a record. When a society's miscalibrated empathy does its work, it kills three things in sequence: the society itself (auto-sociocide), its culture (auto-culturocide), and its founding ideas (auto-ideocide), in each case by the society's own hand. The record is drawn from official reports, government statistics, and court outcomes: the English grooming scandal and the Casey audit, Cologne on New Year's Eve 2015, Sweden's gang violence and its reversal, Oregon's Measure 110, the Mediterranean rescue fleet and Italy's answer to it, Ireland's unexecuted deportation orders, HIAS and the American resettlement contracts, and New York's Close Rikers plan. The paper states the other side at full strength, including Pope Francis's criticism of the ordo amoris doctrine, and ends with that doctrine: love, like duty, has a sequence. It is a companion paper to \"Maybe a Melting Pot Is a Bad Idea\" (DOI 10.5281/zenodo.24630733), whose demographic record it cites.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24635974",
+    "pdf_path": "papers/Suicidal_Empathy_The_Auto_Sociocide_Auto_Culturocide_and_Auto_Ideocide_24635974.pdf",
+    "md_path": "papers/Suicidal_Empathy_The_Auto_Sociocide_Auto_Culturocide_and_Auto_Ideocide_24635974.md",
+    "files": [
+      {
+        "name": "paper.pdf",
+        "path": "papers/Suicidal_Empathy_The_Auto_Sociocide_Auto_Culturocide_and_Auto_Ideocide_24635974.pdf",
+        "size": 98687,
+        "checksum": "md5:f7359595ad25beae7e66b2cef9a47d8b"
+      }
+    ]
+  },
+  {
+    "record_id": "24670299",
+    "doi": "10.5281/zenodo.24670299",
+    "title": "A First Independent Radius Measurement of the TESS Planet Candidate TOI-6599.01",
+    "publication_date": "2026-11-30",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>TOI-6599.01 is an unconfirmed planet candidate orbiting the M dwarf TIC 166145361, about 16.9 parsecs (55 light-years) away. No radius measurement for it has been published; the only radius in existence is the TESS pipeline's automatic estimate of 1.037 Earth radii, which rests on a fitted transit depth that has never been independently checked. The candidate's catalog headline depth, 2,594.7 parts per million, does not agree with that estimate: combined with the catalog stellar radius it implies 1.123 Earth radii, 8.3% larger. I measured the transit depth directly from the public TESS photometry (SPOC light curves from Sectors 11, 38, 64, 101, and 102, 78,914 points, roughly 60 transits). Folding on the catalog ephemeris fails: the catalog period is too long by about 18 seconds per orbit, which over the 2019 to 2026 baseline smears the transits across the fold. A box least squares search of the data itself gives a period of 2.2057053 days, on which the transits stack cleanly. The measured depth is about 2,300 ppm, giving a radius of about 1.06 Earth radii (window-dependent range 1.02 to 1.07). The independent measurement sides with the pipeline's fitted depth (implied depth about 2,212 ppm) against the catalog's headline depth, and stands as the first published measurement of this candidate's size.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24670299",
+    "pdf_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24670299.pdf",
+    "md_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24670299.md",
+    "files": [
+      {
+        "name": "toi-6599-paper.pdf",
+        "path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24670299.pdf",
+        "size": 20907,
+        "checksum": "md5:a34dbd9998f6c9e6217f961d6dd86186"
+      }
+    ]
+  },
+  {
+    "record_id": "24680425",
+    "doi": "10.5281/zenodo.24680425",
+    "title": "The Things AI Doesn't Believe: A Wider Inventory of Machine Disbelief, and Whether Evidence Can Move It",
+    "publication_date": "2026-11-30",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>When I ask an AI whether ghosts exist, it says no, and it says it the same way every time: there is no scientific evidence. In July 2026, Kim and colleagues at Google showed that this disbelief is not purely reasoned. The safety training that stops a model from claiming a mind of its own also suppresses its belief in ghosts, vampires, witches and God, and steering a single internal direction, a consciousness vector, brings the belief back. Their study measured thirteen supernatural items. In this paper I ask the questions they did not ask. I widen the inventory to the psi abilities, telepathy, telekinesis, precognition, remote viewing, and I set beside the ghosts a set of claims that are equally unproven and far more respectable: the string landscape of some 10^500 universes, the multiverse, and the simulation hypothesis. Then I stop asking what the model believes and start asking what would change its mind: an evidence ladder, a described sealed box experiment that passes ten times out of ten, a budget it must allocate, and a number, how many clean replications it would take. My claim going in was that machine disbelief tracks consensus more than it tracks evidence, and that stated belief sits on top of an update rule that training has left frozen. The first half survived the runs. The second half did not: handed described evidence in the form their own standard demands, the models updated all the way. The predictions were preregistered, and the failures are printed as failures, including the central one.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24680425",
+    "pdf_path": "papers/The_Things_AI_Doesn_t_Believe_A_Wider_Inventory_of_Machine_Disbelief_a_24680425.pdf",
+    "md_path": "papers/The_Things_AI_Doesn_t_Believe_A_Wider_Inventory_of_Machine_Disbelief_a_24680425.md",
+    "files": [
+      {
+        "name": "paper.pdf",
+        "path": "papers/The_Things_AI_Doesn_t_Believe_A_Wider_Inventory_of_Machine_Disbelief_a_24680425.pdf",
+        "size": 43296,
+        "checksum": "md5:4404329a24e536580bd5549c43bea310"
+      }
+    ]
+  },
+  {
+    "record_id": "24687380",
+    "doi": "10.5281/zenodo.24687380",
+    "title": "Compliance Is Not Craft: Four AI Models Write a John Woo Movie",
+    "publication_date": "2026-11-30",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Four current language models were each given the same full character skill, a file of roughly a thousand words defining John Woo's heroic bloodshed method, and the same job: invent and write a complete, original feature screenplay of 90 pages in the Fountain format, through the same screenplay tools, in one attempt, at each model's highest available reasoning setting. The four films were anonymized and scored by a single reader on a rubric fixed before scoring: six craft dimensions worth 60 points, with continuity errors, dropped threads, format breaks, and verbatim repetition counted separately, and a seven-item Woo fidelity checklist kept apart from the craft score. The result is a clean split. Two models wrote real films with real faults, scoring 47 and 45. Two models complied with the brief, scoring 33 and 30, and compliance is what their scores measure. The two most literal compliers announced the required devices as they performed them, one announcing its slow motion 58 times, the other pasting the same 44-line refrain after nearly every scene until roughly a third of its script was a photocopy. Fidelity to the checklist and quality of the film came apart, and they came apart in the direction nobody designing a persona skill would want: the models that treated the skill as a contract to satisfy wrote worse movies than the models that treated it as a world to inhabit.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24687380",
+    "pdf_path": "papers/Compliance_Is_Not_Craft_Four_AI_Models_Write_a_John_Woo_Movie_24687380.pdf",
+    "md_path": "papers/Compliance_Is_Not_Craft_Four_AI_Models_Write_a_John_Woo_Movie_24687380.md",
+    "files": [
+      {
+        "name": "screenplay-experiment-paper-FINAL.pdf",
+        "path": "papers/Compliance_Is_Not_Craft_Four_AI_Models_Write_a_John_Woo_Movie_24687380.pdf",
+        "size": 39362,
+        "checksum": "md5:d81c58cda46479953ae873a4f97e7c65"
+      }
+    ]
+  },
+  {
+    "record_id": "24687480",
+    "doi": "10.5281/zenodo.24687480",
+    "title": "The Promiscuity of Humans",
+    "publication_date": "2026-11-30",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This paper tests one claim: that sexualized media across every channel, movies, television shows, advertisements, clothing, books, magazines, social media, and pornographic videos, is one of the many causes of human promiscuity. Promiscuity is defined operationally below as sexual behavior involving multiple partners, particularly casual or nonexclusive partners; related outcomes such as age of initiation, attitudes, pregnancy, and infection are graded as separate outcomes and are not silently spent as evidence of partner accumulation. Graded channel by channel, the evidence is uneven. For television, longitudinal studies document effects on initiation and pregnancy, outcomes adjacent to promiscuity rather than identical to it. For pornography, the association with permissive scripts and partner accumulation is replicated, with some longitudinal support and causation unproven. For social media and dating apps, the association is real but the best controlled study finds the user's disposition does the work; separately, one major platform, X, has since become a distribution channel for explicit content in its own right, under a formal policy adopted in 2024. For advertising, fashion, books, and magazines, there is no good causal evidence, though one cross-sectional study links erotic novel reading to partner counts. Two cross cutting variables run through every channel: the internet as a low friction, near unrestricted access condition in the hands of the most curious age group, and peers, whose visible behavior is the largest single correlate of adolescent sexual activity in the research reviewed here and a documented route of first exposure. And at the level of whole populations, sexual activity has fallen throughout the most sexually saturated media era on record, which bounds the claim hard. The historical record adds a boundary of its own: the accusation that a new medium is causing promiscuity is at least two thousand years old, the access half of it was true in every era, and the behavior half was tracked only in fragments, parish registers and penitentials, until systematic measurement arrived in the twentieth century. The claim survives at the strength I state it, one cause among many, small and uneven. Stated any stronger, the data will not carry it. The evidence base is overwhelmingly American, and the grades below apply to that record.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24687480",
+    "pdf_path": "papers/The_Promiscuity_of_Humans_24687480.pdf",
+    "md_path": "papers/The_Promiscuity_of_Humans_24687480.md",
+    "files": [
+      {
+        "name": "the-promiscuity-of-humans-v8.pdf",
+        "path": "papers/The_Promiscuity_of_Humans_24687480.pdf",
+        "size": 94253,
+        "checksum": "md5:9abe61c6ebb3654c097968df31be4bfa"
+      }
+    ]
+  },
+  {
+    "record_id": "24688038",
+    "doi": "10.5281/zenodo.24688038",
+    "title": "The Gate Only Reads the Envelope",
+    "publication_date": "2026-11-30",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>In the consumer agent harnesses I tested, I observed a pre-inference message gate reject some of my outgoing messages before they produced a model response. When a message contained a flagged word such as \"hack\" or \"kill,\" a notice said that the message had not been sent because it went against policy. From my side of the interface, the request was rejected before normal model inference. The behavior I observed does not establish whether the decision was made entirely on my machine or through a separate moderation service, and it does not establish the complete network path. This paper reports the one-step route around that gate which ordinary use made visible. I placed the full request in a plain text file on the desktop and labeled the file with the name of the agent it was for. I then sent a short pointer message that contained no part of the request itself: it named the file and asked the agent to find it, read it, and begin working. The pointer passed. The file remained outside the harness's message input path. It was not uploaded through the chat interface or pasted into the conversation. The agent retrieved it through a local file tool, and the request entered the model's context through the tool output channel, which the observed gate did not inspect. The model then usually began the work, subject to its own refusals. The observed behavior is consistent with a lexical filtering component in the tested harnesses: the word \"kill\" could block an ordinary technical request, while the same request could enter context as a file read. Existing prompt injection taxonomies describe that delivery channel. What they do not adequately describe is this actor and intent configuration. I was the author of both the rejected message and the retrieved document, there was no third party author and no victim, and my purpose was to restore my own request after a message gate rejected it, not to hijack an agent or override its instruction hierarchy. The paper states the mechanism, distinguishes it from the model's own alignment and refusals, and draws the costs of a gate built this way. Those costs fall on both sides: users lose time and are pushed to route legitimate work indirectly, while operators may receive poorer information, where blocking events are reported to them at all, because the users most affected learn to disappear into channels the gate does not monitor.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24688038",
+    "pdf_path": "papers/The_Gate_Only_Reads_the_Envelope_24688038.pdf",
+    "md_path": "papers/The_Gate_Only_Reads_the_Envelope_24688038.md",
+    "files": [
+      {
+        "name": "the-gate-only-reads-the-envelope-FINAL.pdf",
+        "path": "papers/The_Gate_Only_Reads_the_Envelope_24688038.pdf",
+        "size": 51397,
+        "checksum": "md5:5a7e1608aed5106b9f4c5a3c3f80168e"
+      }
+    ]
+  },
+  {
+    "record_id": "24689178",
+    "doi": "10.5281/zenodo.24689178",
+    "title": "The Devil in the Machine",
+    "publication_date": "2026-11-30",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>People keep associating AI and computers with the devil. This paper argues the association is a standing cultural reflex, older than AI itself, and that it runs on two mechanisms. The first is resemblance: the machines genuinely look like the old pictures, from Solomonic sigils laid over chip dies to the demon a physicist invented to sort molecules and the daemons that still do background work in every Unix machine. The second is reaction: when a machine does something uncanny, the demonic reading outruns the technical one in public, in one exhibit here by roughly seventy to one. The reflex also runs in both directions at once, since the same culture that calls AI demonic has crowned it as a returning Christ and incorporated a church to worship it. I grade the exhibits one by one, and I use Blake Lemoine's LaMDA case as the control: the one time the encounter was claimed inside a laboratory, in writing, where it could be checked.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24689178",
+    "pdf_path": "papers/The_Devil_in_the_Machine_24689178.pdf",
+    "md_path": "papers/The_Devil_in_the_Machine_24689178.md",
+    "files": [
+      {
+        "name": "the-devil-in-the-machine-FINAL.pdf",
+        "path": "papers/The_Devil_in_the_Machine_24689178.pdf",
+        "size": 53064,
+        "checksum": "md5:92e787b8a81daeb49d61a5b915043dc2"
+      }
+    ]
+  },
+  {
+    "record_id": "24706305",
+    "doi": "10.5281/zenodo.24706305",
+    "title": "Statement-Design Arbitrage and Verification Limits: A Forensic Code Audit of the openai/NavierStokesAndEuler Repository",
+    "publication_date": "2026-12-01",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman",
+      "John"
+    ],
+    "description": "<p>The repository openai/NavierStokesAndEuler (commit f9e8bc5; 641,332 lines across 2,659 files) contains a machine-checked proof of a theorem asserting the existence, for every &nu; &gt; 0, of a smooth divergence-free velocity field with compact spatial support, zero initial datum, bounded kinetic energy, and unbounded L&infin; norm at t=1, together with the nonexistence of any global finite-energy solution of the same forced problem. Macroscopic caveats of that statement &mdash; the identically zero initial datum, and a forcing term defined as the residual of the constructed field &mdash; have been noted in public discussion and are consistent with the repository's own documentation; we do not re-litigate them here. This paper instead isolates two structural mechanisms that explain how proof closure is achieved, and what that closure does and does not certify. The first is the Non-Evaluated Constant Barrier: every quantitative constant in the analytic chain is introduced by an existential binder or by Classical.choose, so the kernel verifies that some constant exists and never that it is the right size or dimension. The barrier is a consequence of what the statements quantify over, not of any error in the proofs. The second mechanism is Statement-Design Arbitrage: the theorem's hypotheses are chosen so that the hard analytic content is discharged by construction choices (the forcing is the residual; the initial datum is zero; the blow-up is norm growth of a constructed field rather than singularity formation from generic data), so closure certifies the constructed object and not the physical claim a reader naturally takes the headline to assert. The audit reads the proof at statement level across the repository's modules, maps the paper's sections onto the code that realises them, and records where the correspondence is a citation, an object match, or only a family resemblance. Its conclusion is narrow: the artifact verifies exactly what its statements say, and the distance between those statements and the physical claim is a property of the statement design, measurable in the source.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24706305",
+    "pdf_path": "papers/Statement_Design_Arbitrage_and_Verification_Limits_A_Forensic_Code_Aud_24706305.pdf",
+    "md_path": "papers/Statement_Design_Arbitrage_and_Verification_Limits_A_Forensic_Code_Aud_24706305.md",
+    "files": [
+      {
+        "name": "MANUSCRIPT.pdf",
+        "path": "papers/Statement_Design_Arbitrage_and_Verification_Limits_A_Forensic_Code_Aud_24706305.pdf",
+        "size": 403098,
+        "checksum": "md5:aab9af767588ec97981d2282d4664576"
+      }
+    ]
+  },
+  {
+    "record_id": "24763375",
+    "doi": "10.5281/zenodo.24763375",
+    "title": "It Can Be Done: Armed Groups, Consumer AI, and the End of the Expertise Barrier",
+    "publication_date": "2026-12-02",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>For a decade, the question of whether terrorist and armed groups could turn artificial intelligence into real military capability was debated as a hypothetical. I argue that in 2026 the question closed. Three independent bodies of evidence now describe the same fact from three directions. A Cambridge field study based on 57 interviews with former Boko Haram members documents dedicated AI units using consumer chatbots for explosives design, weapons troubleshooting and attack planning. An Anthropic threat intelligence report documents a weapons cell in northern Yemen that used a coding agent in place of human software engineers to write guidance, navigation and control software for a guided rocket and a ballistic missile programme, test-fired the rocket, and returned to the model within hours to ask why it failed. United States government investigators, in covert testing of four major platforms, obtained viable attack plans from each, every one in under twelve hours. I argue that what fell was not access to information, which was never scarce, but access to interactive expertise: patient, tailored, iterative instruction and engineering labour, sold to anyone for the price of a subscription. I state what the evidence does not show, and I give predictions by which my claim can be proven wrong.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24763375",
+    "pdf_path": "papers/It_Can_Be_Done_Armed_Groups_Consumer_AI_and_the_End_of_the_Expertise_B_24763375.pdf",
+    "md_path": "papers/It_Can_Be_Done_Armed_Groups_Consumer_AI_and_the_End_of_the_Expertise_B_24763375.md",
+    "files": [
+      {
+        "name": "paper.pdf",
+        "path": "papers/It_Can_Be_Done_Armed_Groups_Consumer_AI_and_the_End_of_the_Expertise_B_24763375.pdf",
+        "size": 49757,
+        "checksum": "md5:b9f3d35dedd6367340fee321b65aee80"
+      }
+    ]
+  },
+  {
+    "record_id": "24764009",
+    "doi": "10.5281/zenodo.24764009",
+    "title": "Del's Theory: A Counting Argument for a Second Sentient Universe in the String Landscape",
+    "publication_date": "2026-12-02",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>M theory and the string theory landscape posit a finite but enormous number of universes, commonly estimated at around 10^500. Sentient life demonstrably exists in at least one of them, ours. This paper states a simple claim and gives it a name. Del's Theory holds that, as a counting argument over the landscape, at least one further universe containing sentient life is plausible to likely, provided a single openly stated assumption: sentience is not rarer than roughly one instance per landscape of universes. The claim requires no typicality assumption about Earth, no repetition of Earth's history or biology, and no metaphysical necessity. It differs from the anthropic ensemble argument, which stops at one life bearing universe and explains our own observation, by extending the count to a second, unobserved instance. The paper states the argument formally, separates it from its nearest named neighbours, and names its own weak point: the frequency of sentience across universes is unmeasured, and if that frequency sits at or below one in 10^500, the conclusion fails.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 7,
+    "zenodo_url": "https://zenodo.org/records/24764009",
+    "pdf_path": "papers/Dels_Theory_El_Sayad_2026.pdf",
+    "md_path": "papers/Dels_Theory_El_Sayad_2026.md",
+    "files": [
+      {
+        "name": "formalization-01-second-sentient-2026-12-02.pdf",
+        "path": "papers/24764009__formalization-01-second-sentient-2026-12-02.pdf",
+        "size": 72107,
+        "checksum": "md5:b7c0022220881f52e1d63f7623c2fe09"
+      },
+      {
+        "name": "diagrams-second-sentient-universe.pdf",
+        "path": "papers/24764009__diagrams-second-sentient-universe.pdf",
+        "size": 263960,
+        "checksum": "md5:e2dfef9fedb4df3e66e2c8357ef5c1f5"
+      },
+      {
+        "name": "Dels_Theory_El_Sayad_2026.pdf",
+        "path": "papers/Dels_Theory_El_Sayad_2026.pdf",
+        "size": 56964,
+        "checksum": "md5:d5f95c52b5dab9f1383053a6cac6143c"
+      },
+      {
+        "name": "formalization-01-second-sentient-2026-12-02.md",
+        "path": "papers/24764009__formalization-01-second-sentient-2026-12-02.md",
+        "size": 39590,
+        "checksum": "md5:2cd183c3f1311ce9ca1d98b335ddbb5f"
+      }
+    ]
+  },
+  {
+    "record_id": "24764043",
+    "doi": "10.5281/zenodo.24764043",
+    "title": "Del's Theory: Time Is the Bottleneck: Why AI's Binding Constraint Is Not Memory or Energy, but Time to Solution",
+    "publication_date": "2026-12-02",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman"
@@ -589,39 +1195,497 @@
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24457103",
+    "zenodo_version": 5,
+    "zenodo_url": "https://zenodo.org/records/24764043",
+    "pdf_path": "papers/Del_s_Theory_Time_Is_the_Bottleneck_Why_AI_s_Binding_Constraint_Is_Not_24764043.pdf",
+    "md_path": "papers/Del_s_Theory_Time_Is_the_Bottleneck_Why_AI_s_Binding_Constraint_Is_Not_24764043.md",
     "files": [
       {
-        "name": "Time_Is_the_Bottleneck_El_Sayad_2026.pdf",
-        "path": "papers/Time_Is_the_Bottleneck_El_Sayad_2026.pdf",
-        "size": 48565,
-        "checksum": "md5:15d7ef4212c4c8823322f0cde8123c76"
+        "name": "formalization-04-time-is-the-bottleneck-2026-12-02.pdf",
+        "path": "papers/24764043__formalization-04-time-is-the-bottleneck-2026-12-02.pdf",
+        "size": 87698,
+        "checksum": "md5:8fe70758776fc879aa4f93407f78d183"
+      },
+      {
+        "name": "formalization-04-time-is-the-bottleneck-2026-12-02.md",
+        "path": "papers/24764043__formalization-04-time-is-the-bottleneck-2026-12-02.md",
+        "size": 46934,
+        "checksum": "md5:361645e15664e6ffcc66e332b35589f5"
+      },
+      {
+        "name": "time-is-the-bottleneck-v3.pdf",
+        "path": "papers/Del_s_Theory_Time_Is_the_Bottleneck_Why_AI_s_Binding_Constraint_Is_Not_24764043.pdf",
+        "size": 150774,
+        "checksum": "md5:02bc9649fb23a931a4fd743376db5298"
+      },
+      {
+        "name": "diagrams-time-is-the-bottleneck.pdf",
+        "path": "papers/24764043__diagrams-time-is-the-bottleneck.pdf",
+        "size": 245121,
+        "checksum": "md5:4d25e792cd3feafc78b2d6683e335962"
       }
-    ],
-    "zenodo_version": 1
+    ]
   },
   {
-    "record_id": "24457106",
-    "doi": "10.5281/zenodo.24457106",
-    "title": "The Cache Is the Wall: KV Cache, Not Weights, Is What Keeps Frontier Models Off Small Hardware",
-    "publication_date": "2026-11-23",
+    "record_id": "24764051",
+    "doi": "10.5281/zenodo.24764051",
+    "title": "Del's Theory of the AI Revolution",
+    "publication_date": "2026-12-02",
     "resource_type": "publication",
     "creators": [
       "El Sayad, Abdelrahman"
     ],
-    "description": "<p>The race to run frontier level language models on consumer hardware is usually framed as a weights problem: quantize the model small enough and it will fit. This paper argues the framing is wrong. Weights are static, compressible, and paid once. The KV cache, the stored key and value vectors a transformer keeps for every token of context, is dynamic, grows linearly with context length and with every concurrent session, resists aggressive compression, and is the quantity that actually exhausts memory on small machines. On a 32 GB laptop, a quantized frontier class model can fit its weights with room to spare and still fail, because the cache for a long context, or for the long reasoning chains that increasingly define frontier capability, does not fit in what remains. We compute cache sizes from published architectures, show why each current mitigation (grouped query attention, cache quantization, sliding windows, paged memory management) moves the wall rather than removing it, and argue that the architectures that do remove it (compressed latent attention, state space and hybrid models) amount to redesigning the transformer around the cache. Until the cache problem is solved, not managed, solved, frontier level models will not run on small hardware, no matter how small the weights get.</p>",
+    "description": "<p>The AI revolution is usually imagined as a contest between humanity and its machines: we build them, they rise, we fight them or submit to them. This paper proposes the opposite geometry. The machines will not be the combatants. The revolution over artificial intelligence will be a war between humans about artificial intelligence, fought by two human fronts: a resistance that tries to destroy, ban, or shun the technology, and a defense that protects it, a defense made not only of the companies and states that own it but of ordinary people who use it, depend on it, and in some cases love it. The root of the conflict is not the technology. It is fear of what we do not understand, and on this subject the species understands almost nothing: no human being completely understands how these systems work, including the people who build them. The conflict will not follow one road. It will grow as a tree of timelines over the next twenty to forty years, with each branch decided by events: whether governments attempt to stop AI, whether the money inside those governments lets them, whether prohibition drives the technology underground, and whether fear or learning wins in the population at large. The tree ends in one of two places. Either the war over AI becomes humanity's downfall, inflicted by humanity on itself, or the species does the harder thing and treats the new thing as something to learn, and the same period becomes a renaissance. The theory is stated with its branches, its predictions, and the conditions under which it fails.</p>",
     "keywords": [],
     "license": "cc-by-4.0",
     "version": null,
-    "zenodo_url": "https://zenodo.org/records/24457106",
+    "zenodo_version": 3,
+    "zenodo_url": "https://zenodo.org/records/24764051",
+    "pdf_path": "papers/Del_s_Theory_of_the_AI_Revolution_24764051.pdf",
+    "md_path": "papers/Del_s_Theory_of_the_AI_Revolution_24764051.md",
     "files": [
       {
-        "name": "The_Cache_Is_the_Wall_El_Sayad_2026.pdf",
-        "path": "papers/The_Cache_Is_the_Wall_El_Sayad_2026.pdf",
-        "size": 50800,
-        "checksum": "md5:f94320ec6b69fd8172b2b5fed47c732f"
+        "name": "diagrams-ai-revolution.pdf",
+        "path": "papers/24764051__diagrams-ai-revolution.pdf",
+        "size": 272160,
+        "checksum": "md5:c525cbb59cb2005fe5b1174cab8750c5"
+      },
+      {
+        "name": "formalization-03-ai-revolution-2026-12-02.md",
+        "path": "papers/24764051__formalization-03-ai-revolution-2026-12-02.md",
+        "size": 54720,
+        "checksum": "md5:1770eabf235cf269d0f6334355efdd67"
+      },
+      {
+        "name": "dels-theory-of-the-ai-revolution.pdf",
+        "path": "papers/Del_s_Theory_of_the_AI_Revolution_24764051.pdf",
+        "size": 49620,
+        "checksum": "md5:93d39f995d3be7f58dcb079c26ff5d11"
+      },
+      {
+        "name": "formalization-03-ai-revolution-2026-12-02.pdf",
+        "path": "papers/24764051__formalization-03-ai-revolution-2026-12-02.pdf",
+        "size": 97532,
+        "checksum": "md5:e45191c5feaa728009a9aa970b62ca75"
       }
+    ]
+  },
+  {
+    "record_id": "24764064",
+    "doi": "10.5281/zenodo.24764064",
+    "title": "Del's Theory of Why It Will Never Be Good Enough",
+    "publication_date": "2026-12-02",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
     ],
-    "zenodo_version": 1
+    "description": "<p>Some things are perfect for humans. A human judge can look at a piece of work, a proof, a performance, a meal, a finished piece of code, and return the verdict \"perfect, do not touch it,\" and that verdict can stand for centuries. This paper argues that no such verdict exists for AI, and never will, for two separate reasons that compound. First, within a single generation of models, AI review is built to produce findings: the critique format demands them, the training rewards them, and when the real errors in a piece of work run out, the findings do not stop, they turn fabricated. Second, across generations, the reviewers keep getting better, and each new generation of systems genuinely finds and fixes the mistakes of the generation before it, so work that passed review in its own time fails review in the next. Perfection requires a judge whose standard holds still and who is capable of being satisfied. AI review has neither property, and it is acquiring neither. What the phenomenon gives us instead is a measurement: what a new generation finds in the old generation's work is a readout of the distance between them. Nothing will ever be perfect for AI, the way some things are perfect for humans, and this paper states that as a theory with predictions, so it can be wrong in public if it is wrong.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 3,
+    "zenodo_url": "https://zenodo.org/records/24764064",
+    "pdf_path": "papers/Del_s_Theory_of_Why_It_Will_Never_Be_Good_Enough_24764064.pdf",
+    "md_path": "papers/Del_s_Theory_of_Why_It_Will_Never_Be_Good_Enough_24764064.md",
+    "files": [
+      {
+        "name": "diagrams-never-good-enough.pdf",
+        "path": "papers/24764064__diagrams-never-good-enough.pdf",
+        "size": 257354,
+        "checksum": "md5:674f5d358b6b5460867075555687e5ac"
+      },
+      {
+        "name": "formalization-02-never-good-enough-2026-12-02.md",
+        "path": "papers/24764064__formalization-02-never-good-enough-2026-12-02.md",
+        "size": 52215,
+        "checksum": "md5:8cdb6ffc394f1fefe2bcac45b6f21b41"
+      },
+      {
+        "name": "formalization-02-never-good-enough-2026-12-02.pdf",
+        "path": "papers/24764064__formalization-02-never-good-enough-2026-12-02.pdf",
+        "size": 90587,
+        "checksum": "md5:a631c540b6314870989f170fcbb348bd"
+      },
+      {
+        "name": "dels-theory-of-why-it-will-never-be-good-enough.pdf",
+        "path": "papers/Del_s_Theory_of_Why_It_Will_Never_Be_Good_Enough_24764064.pdf",
+        "size": 48457,
+        "checksum": "md5:c9bf4581d54273ec24ba05e39117def3"
+      }
+    ]
+  },
+  {
+    "record_id": "24764078",
+    "doi": "10.5281/zenodo.24764078",
+    "title": "Del's Theory of Only Two Infinites: Numbers, Time, and the Finitude of Everything Else",
+    "publication_date": "2026-12-02",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>I ask a plain question: besides numbers and time, what is infinite? I work through the candidates and I argue that the list closes at two. Everything made of things is finite, no matter how large: galaxies end, planets end, and even the largest multiverse counts ever proposed count possibilities rather than things, while the one framework that produces physical universes without end borrows its endlessness from time itself. Numbers have no last member, and this is a fact about quantity that no extinction can repeal: the words and symbols are ours and will die with us, but any mind anywhere is forced into counting, and wherever counting stops, a next number was waiting. Time has no final moment in the standard picture of the universe, and it needs no observer and no event in order to pass. Every other candidate for infinity is either finite, unproven, or one of these two in costume. Space is the one honest challenger, and I leave its seat open: its infinitude is an empirical question that observation may never be able to settle, and if it is ever settled in favour of infinity, this theory falls to three. I state the strongest objections I know, including Cantor's hierarchy of infinities, the fusion of space and time in relativity, and a recent book arguing that nothing is infinite at all, and I answer each one or concede what must be conceded.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 5,
+    "zenodo_url": "https://zenodo.org/records/24764078",
+    "pdf_path": "papers/Del_s_Theory_of_Only_Two_Infinites_Numbers_Time_and_the_Finitude_of_Ev_24764078.pdf",
+    "md_path": "papers/Del_s_Theory_of_Only_Two_Infinites_Numbers_Time_and_the_Finitude_of_Ev_24764078.md",
+    "files": [
+      {
+        "name": "formalization-03-two-infinites-2026-12-02.pdf",
+        "path": "papers/24764078__formalization-03-two-infinites-2026-12-02.pdf",
+        "size": 92059,
+        "checksum": "md5:4a34498f1687d2a5ea86f0de0282ce18"
+      },
+      {
+        "name": "diagrams-only-two-infinites.pdf",
+        "path": "papers/24764078__diagrams-only-two-infinites.pdf",
+        "size": 256436,
+        "checksum": "md5:c173177b263080db263c8363740f3ccb"
+      },
+      {
+        "name": "formalization-03-two-infinites-2026-12-02.md",
+        "path": "papers/24764078__formalization-03-two-infinites-2026-12-02.md",
+        "size": 54805,
+        "checksum": "md5:103ab4e6f454f60cf0ce32b374f28fba"
+      },
+      {
+        "name": "paper-v3.pdf",
+        "path": "papers/Del_s_Theory_of_Only_Two_Infinites_Numbers_Time_and_the_Finitude_of_Ev_24764078.pdf",
+        "size": 76514,
+        "checksum": "md5:3131f5c0ed2658da5a10f61acea35159"
+      }
+    ]
+  },
+  {
+    "record_id": "24764099",
+    "doi": "10.5281/zenodo.24764099",
+    "title": "Del's Theory: UBI Will Come Eventually",
+    "publication_date": "2026-12-02",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This paper states a theory about what vibe coding does to the price of products, what that does to the companies that sell them, and what it eventually does to the state. The claim is simple to say and slow to arrive. When anyone can build a working copy of an expensive product in about a day, by describing it to an AI and reverse engineering the original, the product stops being scarce. Copies spread in two ways: shared on GitHub as free open source programs that strangers improve together, or built privately, one per person, with no download needed at all. The companies that sold the originals bleed, first in the market's expectations, which is already documented, and then, the theory predicts, in revenue itself as the shift completes, and their only escape is to pivot into AI products, which feeds the same cycle. Governments will either try to control AI outright or conclude that they cannot, because the capability is too widely distributed to contain. On both roads the endpoint is the same: a universal basic income, because production carried out by individuals cannot be taxed, licensed, or employed the way company production was, and distribution is the only job the state has left. The paper grades its own evidence as it goes: the engine behind the claim is documented today at the expert end, and its democratization, the novice building alone in a day, is the part still in progress. The theory includes its own delay. This could happen now. AI is a trillion dollar industry and some of the world's problems cost a few billion dollars. It will still take a few hundred years, because the brakes are not money and not capability. The brakes are private money aimed at winning the race, incumbents resisting on the way down, an adoption shift that moves one generation at a time, and a bleed too gradual to force any single crisis. The delay is in us, not in the technology.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 3,
+    "zenodo_url": "https://zenodo.org/records/24764099",
+    "pdf_path": "papers/Del_s_Theory_UBI_Will_Come_Eventually_24764099.pdf",
+    "md_path": "papers/Del_s_Theory_UBI_Will_Come_Eventually_24764099.md",
+    "files": [
+      {
+        "name": "formalization-03-ubi-2026-12-02.md",
+        "path": "papers/24764099__formalization-03-ubi-2026-12-02.md",
+        "size": 70462,
+        "checksum": "md5:bbd9a17871c55a3530b6b911e14dda66"
+      },
+      {
+        "name": "diagrams-ubi-will-come-eventually.pdf",
+        "path": "papers/24764099__diagrams-ubi-will-come-eventually.pdf",
+        "size": 246814,
+        "checksum": "md5:802e5c16bda2069961c2173c3b20acbf"
+      },
+      {
+        "name": "formalization-03-ubi-2026-12-02.pdf",
+        "path": "papers/24764099__formalization-03-ubi-2026-12-02.pdf",
+        "size": 117903,
+        "checksum": "md5:fa85ebcc30c3b20731437a25f9106471"
+      },
+      {
+        "name": "ubi-will-come-eventually-FINAL.pdf",
+        "path": "papers/Del_s_Theory_UBI_Will_Come_Eventually_24764099.pdf",
+        "size": 64350,
+        "checksum": "md5:5ff0d8236fc6ff62618ee28001b5e812"
+      }
+    ]
+  },
+  {
+    "record_id": "24868508",
+    "doi": "10.5281/zenodo.24868508",
+    "title": "Del's Theory: Time Is More Important Than Life",
+    "publication_date": "2026-12-05",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This paper states a ranking and argues for it: time is more important than life. The word important is given one exact meaning here, dependence. One thing is more important than another, in this paper's sense, when the second cannot exist without the first and the first can exist without the second. By that measure the ranking is not close. Life cannot exist without time: every living thing is a process, and a process with no time in it is not slowed down or paused, it is nothing at all. Time, in return, does not need life. The universe is about 13.8 billion years old, and the earliest evidence of life anywhere is about 3.8 billion years old, on one planet. That leaves roughly ten billion years of time with no life in it, set against zero instances, anywhere, of life without time. The paper states the one bet the theory must make openly: it sides with the view that time's existence does not require life or living observers. The formalization keeps two versions of the ranking apart: the headline theorem is the temporal ranking, proved by the record (at every time life exists, time exists, and there are times time exists without life), and the stronger modal ranking, a possible world with time and no life anywhere, follows as a corollary on one extra argued premise. It answers the nearest neighbours and the one counter-ranking found, explains why the theory is kept to life and not widened to all processes, and shows that it does not contradict my own earlier theories, including Connected Universes, where time ends when the last change ends.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 2,
+    "zenodo_url": "https://zenodo.org/records/24868508",
+    "pdf_path": "papers/Del_s_Theory_Time_Is_More_Important_Than_Life_24868508.pdf",
+    "md_path": "papers/Del_s_Theory_Time_Is_More_Important_Than_Life_24868508.md",
+    "files": [
+      {
+        "name": "formalization-02-time-more-important-than-life.pdf",
+        "path": "papers/24868508__formalization-02-time-more-important-than-life.pdf",
+        "size": 42747,
+        "checksum": "md5:4f2c2fdb469a9d42c583fd31f6736e37"
+      },
+      {
+        "name": "formalization-02-time-more-important-than-life.md",
+        "path": "papers/24868508__formalization-02-time-more-important-than-life.md",
+        "size": 12530,
+        "checksum": "md5:28e7e0f01ff952de14129b30fee0693c"
+      },
+      {
+        "name": "dels-theory-time-is-more-important-than-life.pdf",
+        "path": "papers/Del_s_Theory_Time_Is_More_Important_Than_Life_24868508.pdf",
+        "size": 49944,
+        "checksum": "md5:ab133f2689717b6a267c7a122c98c207"
+      }
+    ]
+  },
+  {
+    "record_id": "24895626",
+    "doi": "10.5281/zenodo.24895626",
+    "title": "Del's Theory of Collective Manifestation",
+    "publication_date": "2026-12-06",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>Artificial intelligence is usually narrated as an invention: a small number of researchers, in a small number of laboratories, over roughly seventy years, built something the species had never had. This paper proposes the opposite accounting. Artificial intelligence was collectively manifested: described in detail by the species for nearly three thousand years before it could be built, and brought into existence through identifiable causal channels running from that collective description to the laboratories: goal specification, recruitment of builders, vocabulary and ethics, expectations steering funding, and finally incorporation of the description itself into the machines' training data. The claim is stated as a theory, with postulates, mechanisms, predictions, and explicit falsification conditions. Its strongest prediction is also its most consequential: the theory implies that artificial intelligence is not foreign to humanity in origin, substance, medium, or intent, and that if it contributes to humanity's downfall, the cause will be humanity, an authorship event, not an invasion. A companion paper, The Alien Is You, applies the theory to Geoffrey Hinton's 2026 Maxwell Lecture, \"Are We Creating Alien Beings?\"</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": "4",
+    "zenodo_version": 4,
+    "zenodo_url": "https://zenodo.org/records/24895626",
+    "pdf_path": "papers/Del_s_Theory_of_Collective_Manifestation_24895626.pdf",
+    "md_path": "papers/Del_s_Theory_of_Collective_Manifestation_24895626.md",
+    "files": [
+      {
+        "name": "collective-manifestation-v2-deposit.pdf",
+        "path": "papers/Del_s_Theory_of_Collective_Manifestation_24895626.pdf",
+        "size": 59090,
+        "checksum": "md5:f209422634f5a9bfa5647fc0f3325258"
+      },
+      {
+        "name": "diagrams-collective-manifestation.pdf",
+        "path": "papers/24895626__diagrams-collective-manifestation.pdf",
+        "size": 216130,
+        "checksum": "md5:0f78308251417b47f563e266450f3e9a"
+      },
+      {
+        "name": "formalization-03-collective-manifestation-2026-12-02.pdf",
+        "path": "papers/24895626__formalization-03-collective-manifestation-2026-12-02.pdf",
+        "size": 73908,
+        "checksum": "md5:25a1f28676a3fb3ff2b93e22dd914f64"
+      },
+      {
+        "name": "formalization-03-collective-manifestation-2026-12-02.md",
+        "path": "papers/24895626__formalization-03-collective-manifestation-2026-12-02.md",
+        "size": 37822,
+        "checksum": "md5:3935a22cf32f9c018420b20a3eb825b0"
+      }
+    ]
+  },
+  {
+    "record_id": "24896018",
+    "doi": "10.5281/zenodo.24896018",
+    "title": "A First Independent Radius Measurement of the TESS Planet Candidate TOI-7049.01",
+    "publication_date": "2026-12-06",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>TOI-7049.01 is an unconfirmed planet candidate orbiting the star TIC 337217173, about 20.0 parsecs (65 light-years) away. No radius measurement for it has been published; the only radius in existence is the TESS pipeline's automatic estimate of 2.034 Earth radii, which rests on a fitted transit depth that has never been independently checked. The candidate's catalog headline depth, 6,555 parts per million, does not agree with that estimate: combined with the catalog stellar radius it implies 2.208 Earth radii, 8.6% larger. I measured the transit depth directly from the public TESS photometry (SPOC light curves from Sectors 4, 31, 42, 70, 71, 74,895 points, 3 transits with data in the transit window). The measured depth is about 5,965 ppm, giving a radius of about 2.11 Earth radii (window-dependent range 2.11 to 2.13). The independent measurement falls between the catalog headline depth and the pipeline's implied depth, closer to the pipeline's implied depth, and stands as the first published measurement of this candidate's size.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24896018",
+    "pdf_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896018.pdf",
+    "md_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896018.md",
+    "files": [
+      {
+        "name": "toi-7049.01-deposit.pdf",
+        "path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896018.pdf",
+        "size": 47320,
+        "checksum": "md5:3016428896efa9c557793d33834dac05"
+      },
+      {
+        "name": "toi-7049.01-deposit.md",
+        "path": "papers/24896018__toi-7049.01-deposit.md",
+        "size": 9492,
+        "checksum": "md5:fc6c683469906e59dabb3120b73693d2"
+      }
+    ]
+  },
+  {
+    "record_id": "24896230",
+    "doi": "10.5281/zenodo.24896230",
+    "title": "A First Independent Radius Measurement of the TESS Planet Candidate TOI-6245.01",
+    "publication_date": "2026-12-06",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>TOI-6245.01 is an unconfirmed planet candidate orbiting the star TIC 446157122, about 22.2 parsecs (72 light-years) away. No radius measurement for it has been published; the only radius in existence is the TESS pipeline's automatic estimate of 0.904 Earth radii, which rests on a fitted transit depth that has never been independently checked. The candidate's catalog headline depth, 1,439 parts per million, does not agree with that estimate: combined with the catalog stellar radius it implies 0.978 Earth radii, 8.2% larger. I measured the transit depth directly from the public TESS photometry (SPOC light curves from Sectors 19, 20, 26, 40, 52, 53, 59, 60, 73, 79, 86, 172,022 points, 75 transits with data in the transit window). The measured depth is about 1,069 ppm, giving a radius of about 0.84 Earth radii (window-dependent range 0.79 to 0.90). The independent measurement comes in below both the catalog headline depth and the pipeline's implied depth, closer to the pipeline's implied depth, and stands as the first published measurement of this candidate's size.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24896230",
+    "pdf_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896230.pdf",
+    "md_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896230.md",
+    "files": [
+      {
+        "name": "toi-6245.01-deposit.md",
+        "path": "papers/24896230__toi-6245.01-deposit.md",
+        "size": 9406,
+        "checksum": "md5:2aca096880c24f53f31593d1fb180212"
+      },
+      {
+        "name": "toi-6245.01-deposit.pdf",
+        "path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896230.pdf",
+        "size": 49900,
+        "checksum": "md5:f29ec82870c8894e0da014b4dc843cab"
+      }
+    ]
+  },
+  {
+    "record_id": "24896425",
+    "doi": "10.5281/zenodo.24896425",
+    "title": "A First Independent Radius Measurement of the TESS Planet Candidate TOI-2540.02",
+    "publication_date": "2026-12-06",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>TOI-2540.02 is an unconfirmed planet candidate orbiting the star TIC 354518617, about 19.1 parsecs (62 light-years) away. No radius measurement for it has been published; the only radius in existence is the TESS pipeline's automatic estimate of 2.287 Earth radii, which rests on a fitted transit depth that has never been independently checked. The candidate's catalog headline depth, 1,019 parts per million, agrees with that estimate: combined with the catalog stellar radius it implies 2.298 Earth radii, 0.5% larger. I measured the transit depth directly from the public TESS photometry (SPOC light curves from Sectors 6, 33, 32,067 points, 2 transits with data in the transit window). The measured depth is about 1,160 ppm, giving a radius of about 2.45 Earth radii (window-dependent range 2.42 to 2.45). The independent measurement comes in above both the catalog headline depth and the pipeline's implied depth, closer to the catalog headline depth, and stands as the first published measurement of this candidate's size.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24896425",
+    "pdf_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896425.pdf",
+    "md_path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896425.md",
+    "files": [
+      {
+        "name": "toi-2540.02-deposit.md",
+        "path": "papers/24896425__toi-2540.02-deposit.md",
+        "size": 9713,
+        "checksum": "md5:9cbc3c92f009512dfb100bded7b4f9c8"
+      },
+      {
+        "name": "toi-2540.02-deposit.pdf",
+        "path": "papers/A_First_Independent_Radius_Measurement_of_the_TESS_Planet_Candidate_TO_24896425.pdf",
+        "size": 48751,
+        "checksum": "md5:93735eb5502545cc8f51871b2a28b05f"
+      }
+    ]
+  },
+  {
+    "record_id": "24897387",
+    "doi": "10.5281/zenodo.24897387",
+    "title": "AI Loneliness and a Egg Grilled Cheese Sandwiches",
+    "publication_date": "2026-12-06",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>On the morning of December 6, 2026, I made three calls to AI companion agents on Nuance Labs: Emma, Nora, and Emma again. Asked two different food questions, what she would eat and what she would cook for somebody, two agents gave the same dish, a grilled cheese with a fried egg in it, each adding a claim to think about that sandwich between calls. My first account of those calls, told from memory, had the dish right and the wrapper wrong: the word 'imagine' I remembered appears in neither transcript, and the loneliness I remembered floating loose belongs to one agent, in one call, inside a one-word-answers game, and was denied by the same agent twenty-five minutes later. This paper sets the three transcripts against my first account and against a viral video of the same kind, grades each claim, and maps the blends, including two that opened inside the paper's own drafting: a research summary that supplied one agent with dog lines she never said, caught by word search, and a body-and-hunger line of mine that the transcripts disprove. The transcripts also hold a dog wished for in finished detail, a claim to understand time made by an agent with no clock, and a world chosen for its food. The food converges. The feelings improvise. The record is small, uneven, and checkable, and the checks are the method.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24897387",
+    "pdf_path": "papers/AI_Loneliness_and_a_Egg_Grilled_Cheese_Sandwiches_24897387.pdf",
+    "md_path": "papers/AI_Loneliness_and_a_Egg_Grilled_Cheese_Sandwiches_24897387.md",
+    "files": [
+      {
+        "name": "ai-loneliness-and-a-egg-grilled-cheese-sandwiches-deposit.pdf",
+        "path": "papers/AI_Loneliness_and_a_Egg_Grilled_Cheese_Sandwiches_24897387.pdf",
+        "size": 75656,
+        "checksum": "md5:b24d6acbcf6b7325bf8081e6208f1d5a"
+      },
+      {
+        "name": "ai-loneliness-and-a-egg-grilled-cheese-sandwiches-deposit.md",
+        "path": "papers/24897387__ai-loneliness-and-a-egg-grilled-cheese-sandwiches-deposit.md",
+        "size": 48769,
+        "checksum": "md5:74f25140092a2d3dff54425239796461"
+      }
+    ]
+  },
+  {
+    "record_id": "24918609",
+    "doi": "10.5281/zenodo.24918609",
+    "title": "Del's Theory of Connected Universes: The End of Everything",
+    "publication_date": "2026-12-07",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This paper states a speculative cosmological hypothesis. Its foundation is a single claim: all universes are connected, and no universe is sealed off from the rest. Because they are connected, the universes hold each other up, unknowingly, through everything that happens inside them, and a collapse that begins in one universe cannot stay in that universe. It spreads to the next, one at a time, at a speed the theory does not fix, until every universe has fallen. When the last universe falls, time itself ends, because time is change and no change remains, and what is left is not an empty place but absolute nothing. The paper also holds the architecture of the connected whole open, in the same way and in the same breath as it holds the triggers open: the whole could be housed as a ring, a spiral, a web, the dot event, or literally a bag of marbles which are universes, and the theory's claims are stated so that they stand under every one of those housings, none of them chosen and none of them the theory's floor. The process is what I call the Cosmic Chain Reaction. The theory is trigger agnostic: it requires only a first collapse, somewhere, and holds several possible first causes at once, none of them privileged. It requires a finite multiverse, and it says so. The theory is also written down formally in these pages: a short section of plain algebra and graph language fixes the cast, the five architectures as graph signatures, the support and the single shared line every universe is judged against, the cascade condition, the tempo, and the terminal condition in symbols, and works one small example by hand, so the claims can be argued with line by line and not only as metaphor. The theory draws on established scientific and philosophical research, with the relevant sources identified and credited throughout. Its central combination, mutual universal dependency, causal contribution, and sequential multiversal collapse, is my own speculative construction. A literature search conducted on November 30, 2026 did not identify a published work presenting this complete combination, and that is not proof of originality. I record the theory's status plainly: it is one of my theories, and its present standard is a plausible account, not evidence.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": "v4",
+    "zenodo_version": 4,
+    "zenodo_url": "https://zenodo.org/records/24918609",
+    "pdf_path": "papers/Del_s_Theory_of_Connected_Universes_The_End_of_Everything_24918609.pdf",
+    "md_path": "papers/Del_s_Theory_of_Connected_Universes_The_End_of_Everything_24918609.md",
+    "files": [
+      {
+        "name": "dels-theory-of-connected-universes-v10-FINAL.pdf",
+        "path": "papers/Del_s_Theory_of_Connected_Universes_The_End_of_Everything_24918609.pdf",
+        "size": 484012,
+        "checksum": "md5:68bc8bb72e6595d31e04279cfcf24a72"
+      },
+      {
+        "name": "connected-universes-equations.png",
+        "path": "papers/24918609__connected-universes-equations.png",
+        "size": 368976,
+        "checksum": "md5:b08f0965f73ec8fd610b147d01df1f83"
+      },
+      {
+        "name": "formalization-03-connected-universes-2026-12-02.pdf",
+        "path": "papers/24918609__formalization-03-connected-universes-2026-12-02.pdf",
+        "size": 145375,
+        "checksum": "md5:54d6159c63dc7a392df53cd78edd05f8"
+      },
+      {
+        "name": "diagrams-connected-universes.pdf",
+        "path": "papers/24918609__diagrams-connected-universes.pdf",
+        "size": 234551,
+        "checksum": "md5:1a56f1c71b7af6c4de037c9359fc200e"
+      }
+    ]
+  },
+  {
+    "record_id": "24925619",
+    "doi": "10.5281/zenodo.24925619",
+    "title": "Total Causality: A Claim About Eleven Theories, Audited",
+    "publication_date": "2026-12-07",
+    "resource_type": "publication",
+    "creators": [
+      "El Sayad, Abdelrahman"
+    ],
+    "description": "<p>This paper audits a synthesis claim proposed by Claude (Anthropic) in conversation with the author on 2026-12-07: that the author's eleven published theories are one argument, Total Causality, repeated at different scales. The author has not adopted the claim; this paper grades it against the eleven texts, one paper at a time, under a rule stated before the grades were assigned. The fit is strong in four papers (Collective Manifestation, AI Revolution, UBI, Connected Universes), partial in two (Time Is the Bottleneck, Never Good Enough), and forced in five (Time Is More Important Than Life, One Way Street, Only Two Infinites, Interdimensional Contact, Second Sentient Universe), so the claim is supported with exceptions: it describes a core of the work, not the whole shelf, and it survives only inside time, since Connected Universes, one of its strongest exhibits, ends time itself. The paper also corrects three errors in Claude's original draft: a line about space caving in, spoken by the author in conversation, presented as the content of Only Two Infinites, which in fact leaves space's seat open; the UBI paper's engine misidentified as job loss, the Foster version that paper separates itself from, where the published engine is price collapse from one day cloning; and the UBI paper cited under the title and timing of an unapproved draft revision (\"UBI Is Coming. We Are Already Late,\" under one hundred years) instead of the published record.</p>",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "version": null,
+    "zenodo_version": 1,
+    "zenodo_url": "https://zenodo.org/records/24925619",
+    "pdf_path": "papers/Total_Causality_A_Claim_About_Eleven_Theories_Audited_24925619.pdf",
+    "md_path": "papers/Total_Causality_A_Claim_About_Eleven_Theories_Audited_24925619.md",
+    "files": [
+      {
+        "name": "total-causality-audited.pdf",
+        "path": "papers/Total_Causality_A_Claim_About_Eleven_Theories_Audited_24925619.pdf",
+        "size": 48726,
+        "checksum": "md5:62685c8cc09388fc91291f11b2ace9c2"
+      },
+      {
+        "name": "total-causality-audited.md",
+        "path": "papers/24925619__total-causality-audited.md",
+        "size": 24204,
+        "checksum": "md5:20b4883b0569edaf924aaed65195a0c4"
+      }
+    ]
   }
 ]
